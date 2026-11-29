@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ci2jf877qqloy"]
+
+[ext_resource type="Script" uid="uid://dvutw6ftcuevg" path="res://scripts/entidades/trigger.gd" id="1_trigger"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(2, 2, 2)
+
+[node name="Trigger" type="Area3D" unique_id=1947426925]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_trigger")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1279444716]
+
+[node name="Forma" type="CollisionShape3D" parent="." unique_id=1620658781]
+shape = SubResource("BoxShape3D_1")

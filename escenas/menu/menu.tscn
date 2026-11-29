@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dfelo2ogu6pnx"]
+
+[ext_resource type="Script" uid="uid://do4glpjpmnel4" path="res://addons/menu_designer/runtime/ui_menu.gd" id="1_vtdlq"]
+
+[node name="Control" type="Control" unique_id=1375447255]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Menu" type="Control" parent="." unique_id=1694310403]
+texture_filter = 1
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_vtdlq")
+menu_file = "res://menus/menu.json"

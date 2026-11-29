@@ -1,0 +1,458 @@
+{
+	"version": 1,
+	"name": "principal",
+	"reference": [
+		1920,
+		1080
+	],
+	"scale_mode": "fit",
+	"safe_area": true,
+	"background": "#11131c",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "fondo3d",
+			"type": "scene",
+			"scene": "res://_sin_usar/ejemplo/recursos/fondo_3d.tscn",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				0
+			],
+			"size": [
+				100,
+				100
+			],
+			"size_mode": [
+				"%",
+				"%"
+			],
+			"z": -10,
+			"transparent": false,
+			"anim_in": "fade",
+			"anim_in_time": 0.8
+		},
+		{
+			"id": "titulo",
+			"type": "label",
+			"text": "menu.title",
+			"anchor": [
+				0.5,
+				0.0
+			],
+			"offset": [
+				0,
+				90
+			],
+			"size": [
+				1200,
+				140
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 110,
+			"color": "#ffffff",
+			"overrides": {
+				"mobile": {
+					"offset": [
+						0,
+						140
+					]
+				}
+			},
+			"anim_in": "pop",
+			"anim_in_time": 0.5
+		},
+		{
+			"id": "estrella",
+			"type": "image",
+			"texture": "res://_sin_usar/ejemplo/recursos/estrella_hoja.png",
+			"hframes": 4,
+			"vframes": 2,
+			"fps": 12,
+			"anchor": [
+				0.5,
+				0.0
+			],
+			"offset": [
+				-560,
+				155
+			],
+			"size": [
+				110,
+				110
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"anim_in": "pop",
+			"anim_in_delay": 0.3,
+			"anim_idle": "float"
+		},
+		{
+			"id": "estrella2",
+			"type": "image",
+			"texture": "res://_sin_usar/ejemplo/recursos/estrella_hoja.png",
+			"hframes": 4,
+			"vframes": 2,
+			"fps": 12,
+			"anchor": [
+				0.5,
+				0.0
+			],
+			"offset": [
+				560,
+				155
+			],
+			"size": [
+				110,
+				110
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"anim_in": "pop",
+			"anim_in_delay": 0.3,
+			"anim_idle": "float",
+			"anim_idle_speed": 1.3
+		},
+		{
+			"id": "subtitulo",
+			"type": "label",
+			"text": "menu.subtitle",
+			"anchor": [
+				0.5,
+				0.0
+			],
+			"offset": [
+				0,
+				220
+			],
+			"size": [
+				1200,
+				60
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 36,
+			"color": "#9aa3c7",
+			"overrides": {
+				"mobile": {
+					"offset": [
+						0,
+						290
+					]
+				}
+			},
+			"anim_in": "fade",
+			"anim_in_delay": 0.2
+		},
+		{
+			"id": "jugar",
+			"type": "button",
+			"text": "menu.play",
+			"action": "jugar",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				-60
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14,
+			"platforms": [],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						-87.0
+					]
+				}
+			},
+			"default_focus": true,
+			"anim_in": "slide_up",
+			"anim_in_delay": 0.25,
+			"anim_hover": "grow",
+			"anim_press": "punch"
+		},
+		{
+			"id": "opciones",
+			"type": "button",
+			"text": "menu.options",
+			"action": "",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				50
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#2b3350",
+			"radius": 14,
+			"platforms": [],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						72.5
+					]
+				}
+			},
+			"anim_in": "slide_up",
+			"anim_in_delay": 0.25,
+			"anim_hover": "grow",
+			"anim_press": "punch",
+			"goto": "res://menus/opciones.json",
+			"transition": "left"
+		},
+		{
+			"id": "creditos",
+			"type": "button",
+			"text": "menu.credits",
+			"action": "creditos",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				160
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"radius": 14,
+			"platforms": [],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						232.0
+					]
+				}
+			},
+			"anim_in": "slide_up",
+			"anim_in_delay": 0.25,
+			"anim_hover": "wiggle",
+			"anim_press": "punch",
+			"tex_normal": "res://_sin_usar/ejemplo/recursos/boton_normal.png",
+			"tex_hover": "res://_sin_usar/ejemplo/recursos/boton_encima.png",
+			"tex_pressed": "res://_sin_usar/ejemplo/recursos/boton_pulsado.png",
+			"nine_patch_margin": 24,
+			"outline": 6,
+			"outline_color": "#5a3000"
+		},
+		{
+			"id": "salir",
+			"type": "button",
+			"text": "menu.quit",
+			"action": "salir",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				270
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#5a2b35",
+			"radius": 14,
+			"platforms": [
+				"desktop"
+			],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						391.5
+					]
+				}
+			},
+			"anim_in": "slide_up",
+			"anim_in_delay": 0.25,
+			"anim_hover": "grow",
+			"anim_press": "punch"
+		},
+		{
+			"id": "calificar",
+			"type": "button",
+			"text": "menu.rate",
+			"action": "calificar",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				270
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#2b5a3b",
+			"radius": 14,
+			"platforms": [
+				"mobile"
+			],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						391.5
+					]
+				}
+			},
+			"anim_in": "slide_up",
+			"anim_in_delay": 0.25,
+			"anim_hover": "grow",
+			"anim_press": "punch"
+		},
+		{
+			"id": "ayuda_mando",
+			"type": "label",
+			"text": "menu.console_hint",
+			"anchor": [
+				0.5,
+				1.0
+			],
+			"offset": [
+				0,
+				-40
+			],
+			"size": [
+				900,
+				50
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 30,
+			"color": "#9aa3c7",
+			"platforms": [
+				"console"
+			],
+			"anim_in": "fade",
+			"anim_in_delay": 0.6
+		},
+		{
+			"id": "version",
+			"type": "label",
+			"text": "menu.version",
+			"anchor": [
+				1.0,
+				1.0
+			],
+			"offset": [
+				-30,
+				-20
+			],
+			"size": [
+				200,
+				40
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 24,
+			"color": "#5d6585",
+			"align": "right",
+			"platforms": [
+				"!console"
+			],
+			"anim_in": "fade",
+			"anim_in_delay": 0.6
+		}
+	],
+	"stagger": 0.07,
+	"sounds": {
+		"hover": "res://_sin_usar/ejemplo/recursos/pasar.wav",
+		"press": "res://_sin_usar/ejemplo/recursos/pulsar.wav",
+		"back": "res://_sin_usar/ejemplo/recursos/volver.wav",
+		"toggle": "res://_sin_usar/ejemplo/recursos/pulsar.wav"
+	},
+	"transition_time": 0.45,
+	"transition_stagger": 0.04
+}

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_r6nnw"]
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_f28c5"]
+cutoff_hz = 420.0
+resonance = 0.3
+
+[sub_resource type="AudioEffectPitchShift" id="AudioEffectPitchShift_ldvt4"]
+pitch_scale = 0.93
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_xi51i"]
+predelay_msec = 30.0
+room_size = 0.5
+damping = 0.7
+wet = 0.35
+
+[sub_resource type="AudioEffectChorus" id="AudioEffectChorus_gaifw"]
+
+[resource]
+script = ExtResource("1_r6nnw")
+effects = Array[AudioEffect]([SubResource("AudioEffectLowPassFilter_f28c5"), SubResource("AudioEffectPitchShift_ldvt4"), SubResource("AudioEffectReverb_xi51i"), SubResource("AudioEffectChorus_gaifw")])
+volume_db = -2.0
+description = "Apagado, grave y ondulante. Para nadar o hundirse."

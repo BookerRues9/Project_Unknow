@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_yqgh0"]
+
+[sub_resource type="AudioEffectPitchShift" id="AudioEffectPitchShift_ryjeg"]
+pitch_scale = 0.7
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_hfeq4"]
+cutoff_hz = 2200.0
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_uko5d"]
+predelay_msec = 30.0
+room_size = 0.6
+damping = 0.4
+wet = 0.3
+
+[resource]
+script = ExtResource("1_yqgh0")
+effects = Array[AudioEffect]([SubResource("AudioEffectPitchShift_ryjeg"), SubResource("AudioEffectLowPassFilter_hfeq4"), SubResource("AudioEffectReverb_uko5d")])
+description = "Todo más grave y apagado (tiempo bala, muerte, recuerdo)."

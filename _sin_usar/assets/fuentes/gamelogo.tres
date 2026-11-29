@@ -1,0 +1,7 @@
+[gd_resource type="SystemFont" format=3 uid="uid://j8e61o06r2x2"]
+
+[resource]
+font_names = PackedStringArray("Hexagon")
+font_italic = true
+font_weight = 700
+font_stretch = 75

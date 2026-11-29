@@ -1,0 +1,143 @@
+{
+	"version": 1.0,
+	"name": "settings",
+	"reference": [
+		1920.0,
+		1080.0
+	],
+	"scale_mode": "fit",
+	"safe_area": true,
+	"background": "",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "panel",
+			"type": "panel",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-5.0,
+				10.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"size": [
+				1800.0,
+				970.0
+			],
+			"bg_color": "#1b2033ee",
+			"radius": 24.0,
+			"texture": "res://assets/sprites/test.png"
+		},
+		{
+			"id": "pestanas",
+			"type": "tabs",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-660.0,
+				9.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"tabs": [
+				{
+					"text": "Video",
+					"page": "video"
+				},
+				{
+					"text": "Audio",
+					"page": "audio"
+				},
+				{
+					"text": "Controls",
+					"page": "controles"
+				},
+				{
+					"text": "others",
+					"page": "pagina_4"
+				}
+			],
+			"size": [
+				470.0,
+				950.0
+			],
+			"font_size": 30.0,
+			"color": "#ffffff",
+			"bg_color": "#2b3350",
+			"tab_selected_color": "#3a6df0",
+			"radius": 10.0,
+			"tab_spacing": 8.0,
+			"action": "",
+			"tab_layout": "vertical",
+			"tex_normal": "res://assets/sprites/test.png",
+			"tab_align": "center",
+			"tab_size": [
+				100.0,
+				70.0
+			],
+			"switch_keys": false,
+			"tab_anim": "none",
+			"tex_pressed": "",
+			"tex_hover": "",
+			"tex_focus": "res://assets/sprites/test2.png"
+		},
+		{
+			"id": "imagen",
+			"type": "image",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				290.0,
+				160.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"texture": "res://icon.svg",
+			"size": [
+				490.0,
+				360.0
+			]
+		},
+		{
+			"id": "boton",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				10.0,
+				-310.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "xd",
+			"size": [
+				460,
+				90
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14,
+			"action": "",
+			"on_press": "back"
+		}
+	],
+	"pixel_art": true
+}

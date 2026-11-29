@@ -1,0 +1,11 @@
+{
+	"menu_start": "INICIAR",
+	"menu_resume": "CONTINUAR",
+	"menu_settings": "AJUSTES",
+	"menu_exit": "SALIR",
+	"mensaje_bienvenida": "Hola, bienvenido a Project Unknow",
+	"welcome_text": "Hola... ¿puedes oírme?",
+	"welcome_text2": "Bienvenido a [color=yellow]Project Unknow[/color].\nPresiona Z para continuar.",
+	"welcome_text3": "* Encontraste algo extraño.",
+	"guardado_placeholder": "* Guardando... (menú de guardado pendiente)"
+}

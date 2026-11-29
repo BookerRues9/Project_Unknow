@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bxd8ddchmkxif"]
+
+[ext_resource type="Texture2D" uid="uid://d3balcofg1m6h" path="res://assets/sprites/default/default.png" id="1_sse82"]
+
+[resource]
+albedo_texture = ExtResource("1_sse82")
+uv1_triplanar = true
+texture_filter = 0

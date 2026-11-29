@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://b27fmj3igrqae"]
+
+[ext_resource type="Script" uid="uid://bbh5sxyvrp0cj" path="res://scripts/entidades/npc.gd" id="1_npc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.3
+height = 1.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1"]
+radius = 1.8
+
+[node name="NPC" type="StaticBody3D" unique_id=567408808]
+collision_mask = 0
+script = ExtResource("1_npc")
+
+[node name="Colision" type="CollisionShape3D" parent="." unique_id=1418697348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_1")
+
+[node name="Sprite" type="Sprite3D" parent="." unique_id=1793104664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64, 0)
+pixel_size = 0.02
+
+[node name="AreaInteraccion" type="Area3D" parent="." unique_id=811458351]
+collision_layer = 0
+collision_mask = 2
+
+[node name="FormaArea" type="CollisionShape3D" parent="AreaInteraccion" unique_id=2080565187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("SphereShape3D_1")
+
+[node name="Indicador" type="Node3D" parent="." unique_id=1792774995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)

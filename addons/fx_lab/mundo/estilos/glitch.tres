@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="EstiloCorrupcion" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/mundo/estilo_corrupcion.gd" id="1_1lkfr"]
+
+[resource]
+script = ExtResource("1_1lkfr")

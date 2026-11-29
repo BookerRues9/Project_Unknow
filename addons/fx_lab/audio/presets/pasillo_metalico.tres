@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_lk1m8"]
+
+[sub_resource type="AudioEffectDelay" id="AudioEffectDelay_p1is7"]
+tap1_delay_ms = 28.0
+tap1_level_db = -4.0
+tap2_active = false
+tap2_delay_ms = 1.0
+tap2_level_db = -80.0
+feedback_active = true
+feedback_delay_ms = 28.0
+feedback_level_db = -5.0
+feedback_lowpass = 6000.0
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_hp0ii"]
+predelay_msec = 30.0
+room_size = 0.35
+damping = 0.0
+wet = 0.25
+
+[resource]
+script = ExtResource("1_lk1m8")
+effects = Array[AudioEffect]([SubResource("AudioEffectDelay_p1is7"), SubResource("AudioEffectReverb_hp0ii")])
+description = "Rebote metálico corto (ductos, naves, tuberías)."

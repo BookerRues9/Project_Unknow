@@ -1,0 +1,242 @@
+{
+	"version": 1,
+	"name": "opciones",
+	"reference": [
+		1920,
+		1080
+	],
+	"scale_mode": "fit",
+	"safe_area": true,
+	"background": "#11131cdd",
+	"elements": [
+		{
+			"id": "panel",
+			"type": "panel",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				0
+			],
+			"size": [
+				900,
+				760
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"bg_color": "#1b2033",
+			"radius": 24,
+			"border_width": 2,
+			"border_color": "#2f3756"
+		},
+		{
+			"id": "titulo",
+			"type": "label",
+			"text": "options.title",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				-300
+			],
+			"size": [
+				800,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 64,
+			"color": "#ffffff"
+		},
+		{
+			"id": "vol_txt",
+			"type": "label",
+			"text": "options.volume",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-200,
+				-170
+			],
+			"size": [
+				360,
+				60
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 34,
+			"color": "#ffffff",
+			"align": "left"
+		},
+		{
+			"id": "volumen",
+			"type": "slider",
+			"action": "volumen",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				180,
+				-170
+			],
+			"size": [
+				380,
+				50
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"min": 0,
+			"max": 1,
+			"step": 0.05,
+			"value": 0.8
+		},
+		{
+			"id": "pantalla",
+			"type": "toggle",
+			"text": "options.fullscreen",
+			"action": "pantalla_completa",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				-70
+			],
+			"size": [
+				740,
+				70
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 34,
+			"color": "#ffffff",
+			"platforms": [
+				"desktop"
+			]
+		},
+		{
+			"id": "vibracion",
+			"type": "toggle",
+			"text": "options.vibration",
+			"action": "vibracion",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				-70
+			],
+			"size": [
+				740,
+				70
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 34,
+			"color": "#ffffff",
+			"value": true,
+			"platforms": [
+				"mobile"
+			]
+		},
+		{
+			"id": "idioma_txt",
+			"type": "label",
+			"text": "options.language",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-200,
+				40
+			],
+			"size": [
+				360,
+				60
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 34,
+			"color": "#ffffff",
+			"align": "left"
+		},
+		{
+			"id": "idioma",
+			"type": "dropdown",
+			"action": "idioma",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				180,
+				40
+			],
+			"size": [
+				380,
+				64
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 30,
+			"color": "#ffffff",
+			"options": [
+				"options.lang_es",
+				"options.lang_en"
+			]
+		},
+		{
+			"id": "volver",
+			"type": "button",
+			"text": "options.back",
+			"action": "back",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				260
+			],
+			"size": [
+				420,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14,
+			"default_focus": true
+		}
+	]
+}

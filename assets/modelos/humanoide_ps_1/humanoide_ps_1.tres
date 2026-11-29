@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="ModeloLP" format=3 uid="uid://bsaoqxbi3xeyr"]
+
+[ext_resource type="Script" uid="uid://cfko78ocac7od" path="res://addons/taller3d/core/modelo_lp.gd" id="1_larpv"]
+
+[resource]
+script = ExtResource("1_larpv")
+nombre = "humanoide_ps1"
+tipo = "humanoide"
+partes = [{
+"afinar_abajo": 1.0,
+"afinar_arriba": 1.0,
+"anillos": 6,
+"brilla": false,
+"caras": {},
+"color": Color(0.7625, 0, 0, 1),
+"doble_cara": false,
+"forma": "texto",
+"id": 1,
+"inclinar": Vector2(0, 0),
+"nombre": "npc_y_savepoint",
+"offset": Vector3(0, 0.5, 0),
+"padre": -1,
+"pos": Vector3(0, 0, 0),
+"profundidad": 0.3,
+"rol": "",
+"rot": Vector3(0, 0, 0),
+"ruido": 0.0,
+"seg": 8,
+"semilla": 1,
+"tam": Vector3(1, 1, 1),
+"tex_escala": 1.0,
+"texto": "npc_y_savepoint",
+"textura": "",
+"torcer": 0.0,
+"visible": true
+}]
+animaciones = [{
+"bucle": true,
+"claves": [{
+"poses": {},
+"t": 0.0
+}, {
+"poses": {},
+"t": 0.25
+}, {
+"poses": {},
+"t": 0.5
+}, {
+"poses": {},
+"t": 0.75
+}, {
+"poses": {},
+"t": 1.0
+}, {
+"poses": {},
+"t": 1.25
+}, {
+"poses": {},
+"t": 1.5
+}, {
+"poses": {},
+"t": 1.75
+}],
+"duracion": 2.0,
+"nombre": "quieto"
+}, {
+"bucle": true,
+"claves": [{
+"poses": {},
+"t": 0.0
+}, {
+"poses": {},
+"t": 0.08
+}, {
+"poses": {},
+"t": 0.17
+}, {
+"poses": {},
+"t": 0.25
+}, {
+"poses": {},
+"t": 0.33
+}, {
+"poses": {},
+"t": 0.42
+}, {
+"poses": {},
+"t": 0.5
+}, {
+"poses": {},
+"t": 0.58
+}, {
+"poses": {},
+"t": 0.67
+}, {
+"poses": {},
+"t": 0.75
+}, {
+"poses": {},
+"t": 0.8300000000000001
+}, {
+"poses": {},
+"t": 0.92
+}],
+"duracion": 1.0,
+"nombre": "caminar"
+}]
+objetivo = "ps1_objeto"

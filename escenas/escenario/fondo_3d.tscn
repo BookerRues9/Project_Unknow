@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StandardMaterial3D" id="mat_fondo"]
+albedo_color = Color(0.35, 0.33, 0.45, 1)
+
+[node name="Fondo3D" type="Node3D"]
+
+[node name="ParedFondo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -12)
+use_collision = false
+size = Vector3(30, 8, 1)
+material_override = SubResource("mat_fondo")
+
+[node name="PilarIzq" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 3, -9)
+use_collision = false
+size = Vector3(1.5, 6, 1.5)
+material_override = SubResource("mat_fondo")
+
+[node name="PilarDer" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 3, -9)
+use_collision = false
+size = Vector3(1.5, 6, 1.5)
+material_override = SubResource("mat_fondo")
+
+[node name="CuboFlotante1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 6, -10)
+use_collision = false
+size = Vector3(1.5, 1.5, 1.5)
+material_override = SubResource("mat_fondo")
+
+[node name="CuboFlotante2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 7, -10)
+use_collision = false
+size = Vector3(1, 1, 1)
+material_override = SubResource("mat_fondo")

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://c63nvr61gnf4y"]
+
+[ext_resource type="Script" uid="uid://bqpus5ydydwp8" path="res://escenas/main/main.gd" id="1_paxdn"]
+
+[node name="PantallaPrincipal" type="Control" unique_id=1637353950]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_paxdn")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1312988843]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Centrador" type="CenterContainer" parent="." unique_id=2112526163]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ContenedorJuego" type="SubViewportContainer" parent="Centrador" unique_id=1385512234]
+layout_mode = 2
+mouse_behavior_recursive = 2
+
+[node name="PantallaJuego" type="SubViewport" parent="Centrador/ContenedorJuego" unique_id=1459435778]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(640, 480)
+render_target_update_mode = 4
+
+[node name="CapaUI" type="CanvasLayer" parent="." unique_id=490267675]

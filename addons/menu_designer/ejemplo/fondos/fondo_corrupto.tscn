@@ -1,0 +1,112 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/mundo/zona_corrupta_3d.gd" id="1_prxys"]
+[ext_resource type="Resource" path="res://addons/fx_lab/mundo/estilos/vacio.tres" id="2_wa18x"]
+[ext_resource type="Script" path="res://addons/menu_designer/runtime/camara_fondo_3d.gd" id="3_iyci4"]
+
+[sub_resource type="Environment" id="Environment_l7hh7"]
+background_mode = 1
+ambient_light_source = 2
+ambient_light_color = Color(0.35, 0.35, 0.4, 1)
+fog_enabled = true
+fog_light_color = Color(0.16470589, 0.039215688, 0.23921569, 1)
+fog_density = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a6k2n"]
+albedo_color = Color(0.11372549, 0.12156863, 0.16862746, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cepwh"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g5lrh"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_htklj"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eeyd2"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6xhqi"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v3vwb"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r5525"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2r7b"]
+albedo_color = Color(0.29803923, 0.3372549, 0.41568628, 1)
+
+[node name="FondoCorrupto" type="Node3D" unique_id=2087595938]
+
+[node name="@WorldEnvironment@20" type="WorldEnvironment" parent="." unique_id=781010932]
+environment = SubResource("Environment_l7hh7")
+
+[node name="@CSGBox3D@21" type="CSGBox3D" parent="." unique_id=1826388835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+size = Vector3(14, 1, 14)
+material = SubResource("StandardMaterial3D_a6k2n")
+
+[node name="@CSGBox3D@22" type="CSGBox3D" parent="." unique_id=1429978135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, 0)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_cepwh")
+
+[node name="@CSGBox3D@23" type="CSGBox3D" parent="." unique_id=807405160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.535534, 1.5, 3.535534)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_g5lrh")
+
+[node name="@CSGBox3D@24" type="CSGBox3D" parent="." unique_id=1484617311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.061617e-16, 1.5, 5)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_htklj")
+
+[node name="@CSGBox3D@25" type="CSGBox3D" parent="." unique_id=1782818452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.535534, 1.5, 3.535534)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_eeyd2")
+
+[node name="@CSGBox3D@26" type="CSGBox3D" parent="." unique_id=1268083283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.5, 6.123234e-16)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_6xhqi")
+
+[node name="@CSGBox3D@27" type="CSGBox3D" parent="." unique_id=116996310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.535534, 1.5, -3.535534)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_v3vwb")
+
+[node name="@CSGBox3D@28" type="CSGBox3D" parent="." unique_id=1140442888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.18485e-16, 1.5, -5)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_r5525")
+
+[node name="@CSGBox3D@29" type="CSGBox3D" parent="." unique_id=846441085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.535534, 1.5, -3.535534)
+size = Vector3(0.6, 3, 0.6)
+material = SubResource("StandardMaterial3D_g2r7b")
+
+[node name="@Node3D@30" type="Node3D" parent="." unique_id=433625306]
+script = ExtResource("1_prxys")
+tamano = Vector3(2.5, 2.5, 2.5)
+solida = false
+estilo = ExtResource("2_wa18x")
+
+[node name="@OmniLight3D@31" type="OmniLight3D" parent="." unique_id=49014959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+light_color = Color(0.7058824, 0.5568628, 0.6784314, 1)
+omni_range = 12.0
+
+[node name="Centro" type="Marker3D" parent="." unique_id=1670061871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+
+[node name="CamaraFondo" type="Camera3D" parent="." unique_id=1173561261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 8)
+script = ExtResource("3_iyci4")
+modo = 1
+duracion = 60.0
+balanceo = 0.1
+mirar_a = NodePath("../Centro")

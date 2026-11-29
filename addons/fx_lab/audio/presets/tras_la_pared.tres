@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_id3xw"]
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_d37vl"]
+cutoff_hz = 650.0
+resonance = 0.2
+
+[sub_resource type="AudioEffectAmplify" id="AudioEffectAmplify_hfgbr"]
+volume_db = -6.0
+
+[resource]
+script = ExtResource("1_id3xw")
+effects = Array[AudioEffect]([SubResource("AudioEffectLowPassFilter_d37vl"), SubResource("AudioEffectAmplify_hfgbr")])
+description = "Como oír desde otra habitación."

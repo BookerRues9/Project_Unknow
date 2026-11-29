@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_6sx50"]
+
+[sub_resource type="AudioEffectHighPassFilter" id="AudioEffectHighPassFilter_rkl00"]
+cutoff_hz = 450.0
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_nxq4j"]
+cutoff_hz = 3200.0
+
+[sub_resource type="AudioEffectDistortion" id="AudioEffectDistortion_x5u6y"]
+mode = 3
+drive = 0.25
+
+[resource]
+script = ExtResource("1_6sx50")
+effects = Array[AudioEffect]([SubResource("AudioEffectHighPassFilter_rkl00"), SubResource("AudioEffectLowPassFilter_nxq4j"), SubResource("AudioEffectDistortion_x5u6y")])
+description = "Altavoz pequeño de radio o walkie-talkie."

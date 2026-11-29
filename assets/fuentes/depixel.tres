@@ -1,0 +1,4 @@
+[gd_resource type="SystemFont" format=3 uid="uid://danjw5xdhwiah"]
+
+[resource]
+font_names = PackedStringArray("DePixel Schmal")

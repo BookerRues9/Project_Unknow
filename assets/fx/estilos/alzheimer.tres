@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EstiloCorrupcion" format=3 uid="uid://csoogwfchqhhk"]
+
+[ext_resource type="Script" uid="uid://cpuvy7bvstt4m" path="res://addons/fx_lab/mundo/estilo_corrupcion.gd" id="1_alz"]
+[ext_resource type="Texture2D" uid="uid://d3balcofg1m6h" path="res://assets/sprites/default/default.png" id="2_epj2w"]
+
+[resource]
+script = ExtResource("1_alz")
+color_1 = Color(1, 1, 1, 1)
+color_2 = Color(1, 1, 1, 1)
+color_4 = Color(1, 1, 1, 1)
+modo_color = 0
+color_vacio = Color(1, 1, 1, 1)
+agujeros = 0.7
+brillo = 0.9
+variacion_brillo = 0.2
+forma = 2
+relleno = 0.9
+borde = 0.12
+oscuridad_borde = 0.5
+textura_con_color = true
+movimiento = 1
+deriva = 0.85
+cubos = 0
+textura_cubos = ExtResource("2_epj2w")
+modo_cubos = 1

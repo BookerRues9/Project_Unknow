@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_e13gs"]
+
+[sub_resource type="AudioEffectPitchShift" id="AudioEffectPitchShift_e551a"]
+pitch_scale = 0.8
+
+[sub_resource type="AudioEffectPhaser" id="AudioEffectPhaser_wvja1"]
+rate_hz = 0.3
+depth = 0.8
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_kh5ph"]
+predelay_msec = 30.0
+room_size = 0.9
+damping = 0.2
+
+[sub_resource type="AudioEffectChorus" id="AudioEffectChorus_ix4id"]
+
+[resource]
+script = ExtResource("1_e13gs")
+effects = Array[AudioEffect]([SubResource("AudioEffectPitchShift_e551a"), SubResource("AudioEffectPhaser_wvja1"), SubResource("AudioEffectReverb_kh5ph"), SubResource("AudioEffectChorus_ix4id")])
+description = "Grave, ondulante y con mucha reverberación. Sueños, locura, otro mundo."

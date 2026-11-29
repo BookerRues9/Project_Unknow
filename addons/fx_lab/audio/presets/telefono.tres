@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_e4ixx"]
+
+[sub_resource type="AudioEffectBandPassFilter" id="AudioEffectBandPassFilter_mh4ps"]
+cutoff_hz = 1400.0
+resonance = 0.7
+
+[sub_resource type="AudioEffectDistortion" id="AudioEffectDistortion_spgh8"]
+mode = 2
+drive = 0.5
+
+[resource]
+script = ExtResource("1_e4ixx")
+effects = Array[AudioEffect]([SubResource("AudioEffectBandPassFilter_mh4ps"), SubResource("AudioEffectDistortion_spgh8")])
+description = "Llamada telefónica vieja."

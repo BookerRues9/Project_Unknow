@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_jt8ur"]
+
+[sub_resource type="AudioEffectPitchShift" id="AudioEffectPitchShift_m7sy4"]
+pitch_scale = 1.7
+
+[resource]
+script = ExtResource("1_jt8ur")
+effects = Array[AudioEffect]([SubResource("AudioEffectPitchShift_m7sy4")])
+description = "Voz aguda y rápida (cómico o criaturas pequeñas)."

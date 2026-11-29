@@ -1,0 +1,12 @@
+{
+	"menu_start": "START",
+	"menu_resume": "RESUME",
+	"menu_settings": "SETTINGS",
+	"menu_exit": "EXIT",
+	"mensaje_bienvenida": "Hello, welcome to Project Unknow",
+	"hola_end": "hola,end",
+	"welcome_text": "Hello... can you hear me?",
+	"welcome_text2": "Welcome to [color=yellow]Project Unknow[/color].\nPress Z to continue.",
+	"welcome_text3": "* You found something strange.",
+	"guardado_placeholder": "* Saving... (save menu not made yet)"
+}

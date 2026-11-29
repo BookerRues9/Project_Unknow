@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_1c2qd"]
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_ws8n7"]
+predelay_msec = 70.0
+damping = 0.35
+wet = 0.4
+
+[sub_resource type="AudioEffectDelay" id="AudioEffectDelay_dqqqn"]
+tap1_delay_ms = 260.0
+tap1_level_db = -10.0
+tap2_delay_ms = 520.0
+tap2_level_db = -16.0
+feedback_active = true
+feedback_delay_ms = 380.0
+feedback_level_db = -14.0
+feedback_lowpass = 3500.0
+
+[resource]
+script = ExtResource("1_1c2qd")
+effects = Array[AudioEffect]([SubResource("AudioEffectReverb_ws8n7"), SubResource("AudioEffectDelay_dqqqn")])
+description = "Eco largo con rebotes en roca. Cuevas, minas, túneles."

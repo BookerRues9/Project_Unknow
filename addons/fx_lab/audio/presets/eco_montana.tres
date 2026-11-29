@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_86qso"]
+
+[sub_resource type="AudioEffectDelay" id="AudioEffectDelay_igp7b"]
+tap1_delay_ms = 450.0
+tap2_delay_ms = 900.0
+feedback_active = true
+feedback_delay_ms = 450.0
+feedback_level_db = -10.0
+feedback_lowpass = 2500.0
+
+[resource]
+script = ExtResource("1_86qso")
+effects = Array[AudioEffect]([SubResource("AudioEffectDelay_igp7b")])
+description = "Eco claro y lejano que se repite (cañón, montaña, gritar al vacío)."

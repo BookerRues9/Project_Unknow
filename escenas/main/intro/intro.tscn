@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d3840hui8ll6s"]
+
+[ext_resource type="Script" uid="uid://bw8tmxbxj02n" path="res://escenas/main/intro/intro.gd" id="1_opoay"]
+[ext_resource type="Texture2D" uid="uid://c1xku0jknjvo8" path="res://assets/sprites/booker.png" id="2_67r2c"]
+[ext_resource type="Texture2D" uid="uid://d2oht0qb2lkml" path="res://assets/sprites/godot.png" id="3_rlj7j"]
+[ext_resource type="Texture2D" uid="uid://ke5r8a622lfm" path="res://assets/sprites/EULA.png" id="4_a7aot"]
+
+[node name="Intro" type="Control" unique_id=136654370]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_opoay")
+imagen_1 = ExtResource("2_67r2c")
+imagen_2 = ExtResource("3_rlj7j")
+imagen_legal = ExtResource("4_a7aot")
+escena_menu = "uid://dfelo2ogu6pnx"

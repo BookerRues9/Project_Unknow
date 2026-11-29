@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ScreenFXStack" format=3 uid="uid://d0jfk0bsy17et"]
+
+[ext_resource type="Shader" uid="uid://mdbaf86ach8o" path="res://addons/fx_lab/shaders/pantalla/psx_dither.gdshader" id="1_mxwvp"]
+[ext_resource type="Script" uid="uid://xh4unpcj57mu" path="res://addons/fx_lab/runtime/screen_fx_stack.gd" id="2_7ea3t"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_od005"]
+shader = ExtResource("1_mxwvp")
+shader_parameter/resolucion_y = 287.0
+shader_parameter/bits_por_canal = 6.0
+shader_parameter/fuerza_dither = 2.0
+
+[resource]
+script = ExtResource("2_7ea3t")
+effects = Array[ShaderMaterial]([SubResource("ShaderMaterial_od005")])

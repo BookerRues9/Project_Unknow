@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_7cl0t"]
+
+[sub_resource type="AudioEffectDelay" id="AudioEffectDelay_835w2"]
+tap1_delay_ms = 140.0
+tap1_level_db = -14.0
+tap2_active = false
+tap2_delay_ms = 1.0
+tap2_level_db = -80.0
+feedback_level_db = -12.0
+feedback_lowpass = 8000.0
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_lmqu3"]
+predelay_msec = 40.0
+room_size = 0.6
+damping = 0.6
+wet = 0.15
+
+[resource]
+script = ExtResource("1_7cl0t")
+effects = Array[AudioEffect]([SubResource("AudioEffectDelay_835w2"), SubResource("AudioEffectReverb_lmqu3")])
+description = "Espacio abierto con un rebote lejano (ciudad, valle)."

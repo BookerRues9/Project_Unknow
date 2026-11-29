@@ -1,0 +1,4 @@
+[gd_resource type="SystemFont" format=3 uid="uid://dap0halcosjay"]
+
+[resource]
+font_names = PackedStringArray("Digital-7")

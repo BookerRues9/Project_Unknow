@@ -82,34 +82,53 @@ Shortcuts/Brush/Cycle_Swatch_Color=Object(Shortcut,"resource_local_to_scene":fal
 
 config/name="Project_Unknow"
 config/version="0.0.1"
-run/main_scene="uid://bc4q1gamgwsmi"
+run/main_scene="uid://c63nvr61gnf4y"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+boot_splash/show_image=false
+boot_splash/stretch_mode=0
+boot_splash/use_filter=false
+
+[audio]
+
+buses/default_bus_layout="uid://cuf047bb8d35j"
 
 [autoload]
 
 SceneTransition="*uid://8lq2ihqv06l6"
 Deviceglobals="*uid://ue2bon3m43da"
 GameManager="*uid://b1oqv1pc34rni"
-DebugUi="*uid://cfuo7ekp5nis7"
-logger="*uid://b2l533y1w4fq2"
-InputManager="*uid://b8sahufwlvbuv"
-DialogManager="*uid://twk6083jeqtg"
-indicador="*uid://bpma0u26gq7v2"
+FXLab="*uid://bmg574sqq8ftm"
+Debuglog="*uid://dk6ut8oqft2m6"
+Lang="*uid://ci0etss1688we"
+Dialog="*uid://sgwaa8sb0p3u"
+
+[compression]
+
+formats/zstd/long_distance_matching=true
 
 [display]
 
-window/size/viewport_width=960
-window/size/viewport_height=540
-window/size/initial_position_type=0
+window/size/viewport_width=640
+window/size/viewport_height=480
 window/size/resizable=false
+window/size/maximize_disabled=true
+window/size/window_width_override=960
+window/size/window_height_override=540
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="Project_Unknow"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/camaras/plugin.cfg", "res://addons/fx_lab/plugin.cfg", "res://addons/menu_designer/plugin.cfg", "res://addons/taller3d/plugin.cfg")
 
 [global_group]
 
 Player="es el jugador el prota de este game"
-UIdebug="UIDEBUG"
+camara_juego="camara en gamenplay"
 
 [input]
 
@@ -178,9 +197,52 @@ rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=0
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=0
+textures/default_filters/anisotropic_filtering_level=0
+anti_aliasing/screen_space_roughness_limiter/enabled=false
+anti_aliasing/screen_space_roughness_limiter/amount=0.01
+anti_aliasing/screen_space_roughness_limiter/limit=0.01
+anti_aliasing/quality/smaa_edge_detection_threshold=0.01
 scaling_3d/mode=5
 scaling_3d/mode.ios=5
 scaling_3d/mode.macos=5
+scaling_3d/fsr_sharpness=0.0
 textures/decals/filter=0
 textures/light_projectors/filter=0
 environment/glow/upscale_mode=0
+
+[shader_globals]
+
+affine_texture_mapping={
+"type": "bool",
+"value": false
+}
+fog_color={
+"type": "color",
+"value": Color(0, 0, 0, 1)
+}
+fog_start_distance={
+"type": "float",
+"value": 0.0
+}
+fog_end_distance={
+"type": "float",
+"value": 0.0
+}
+cull_distance={
+"type": "float",
+"value": 64.0
+}
+texture_filtering={
+"type": "bool",
+"value": false
+}
+texture_lod_halve_distance={
+"type": "float",
+"value": 0.0
+}
+vertex_snap_intensity={
+"type": "int",
+"value": 2
+}

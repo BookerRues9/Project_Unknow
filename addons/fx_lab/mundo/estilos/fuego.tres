@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EstiloCorrupcion" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/mundo/estilo_corrupcion.gd" id="1_ke7en"]
+
+[resource]
+script = ExtResource("1_ke7en")
+num_colores = 3
+color_1 = Color(1, 0.8784314, 0.4, 1)
+color_2 = Color(1, 0.48235294, 0, 1)
+color_3 = Color(0.7019608, 0, 0, 1)
+modo_color = 1
+color_vacio = Color(0.101960786, 0.019607844, 0, 1)
+agujeros = 0.25
+brillo = 1.8
+pulso = 0.3
+pulso_vel = 6.0
+movimiento = 1
+deriva = 0.7
+direccion = Vector3(0, 1, 0)
+forma_cubos = 1
+modo_cubos = 3
+vel_cubos = 1.5

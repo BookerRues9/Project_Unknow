@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" uid="uid://cpn1l2lkua3yk" path="res://assets/sprites/wall_floor.png" id="1_telon"]
+
+[node name="Telon" type="Sprite3D"]
+texture_filter = 0
+pixel_size = 0.08
+texture = ExtResource("1_telon")

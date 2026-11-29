@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_drkja"]
+
+[sub_resource type="AudioEffectPitchShift" id="AudioEffectPitchShift_vxfla"]
+pitch_scale = 0.6
+
+[sub_resource type="AudioEffectDistortion" id="AudioEffectDistortion_w817r"]
+mode = 3
+drive = 0.3
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_omld7"]
+predelay_msec = 30.0
+room_size = 0.4
+wet = 0.25
+
+[resource]
+script = ExtResource("1_drkja")
+effects = Array[AudioEffect]([SubResource("AudioEffectPitchShift_vxfla"), SubResource("AudioEffectDistortion_w817r"), SubResource("AudioEffectReverb_omld7")])
+description = "Voz grave y sucia de monstruo o demonio."

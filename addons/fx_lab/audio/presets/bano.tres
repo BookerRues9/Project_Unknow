@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_ugspi"]
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_cllr8"]
+predelay_msec = 8.0
+room_size = 0.25
+damping = 0.05
+wet = 0.35
+
+[resource]
+script = ExtResource("1_ugspi")
+effects = Array[AudioEffect]([SubResource("AudioEffectReverb_cllr8")])
+description = "Sala pequeña con azulejos: rebote corto y brillante."

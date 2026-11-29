@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="ModeloLP" format=3 uid="uid://c3u81lumi6eoa"]
+
+[ext_resource type="Script" uid="uid://cfko78ocac7od" path="res://addons/taller3d/core/modelo_lp.gd" id="1_orj8q"]
+
+[resource]
+script = ExtResource("1_orj8q")
+nombre = "save"
+tipo = "objeto"
+partes = [{
+"afinar_abajo": 1.0,
+"afinar_arriba": 1.0,
+"anillos": 6,
+"brilla": false,
+"caras": {},
+"color": Color(0.93125, 0.41906253, 0, 1),
+"doble_cara": false,
+"forma": "esfera",
+"id": 1,
+"inclinar": Vector2(0, 0),
+"nombre": "esfera",
+"offset": Vector3(0, 0.25, 0),
+"padre": -1,
+"pos": Vector3(0, 0.32, 0),
+"rol": "",
+"rot": Vector3(0, 0, 0),
+"ruido": 0.0,
+"seg": 8,
+"semilla": 1,
+"tam": Vector3(0.5, 0.5, 0.5),
+"tex_escala": 1.0,
+"textura": "",
+"torcer": 0.0,
+"visible": true
+}, {
+"afinar_abajo": 1.05,
+"afinar_arriba": 999.0,
+"anillos": 6,
+"brilla": false,
+"caras": {},
+"color": Color(0.88125, 0.38003907, 0, 1),
+"doble_cara": false,
+"forma": "cono",
+"id": 2,
+"inclinar": Vector2(0, 0),
+"nombre": "cono",
+"offset": Vector3(0, 0.26, 0),
+"padre": 1,
+"pos": Vector3(0, -0.29, 0),
+"rol": "",
+"rot": Vector3(0, 2, 0),
+"ruido": 0.1,
+"seg": 6,
+"semilla": 1,
+"tam": Vector3(0.5, 0.59, 0.5),
+"tex_escala": 1.0,
+"textura": "",
+"torcer": 0.0,
+"visible": true
+}]
+animaciones = [{
+"bucle": true,
+"claves": [{
+"poses": {},
+"t": 0.0
+}, {
+"poses": {},
+"t": 0.25
+}, {
+"poses": {},
+"t": 0.5
+}, {
+"poses": {},
+"t": 0.75
+}, {
+"poses": {},
+"t": 1.0
+}, {
+"poses": {},
+"t": 1.25
+}, {
+"poses": {},
+"t": 1.5
+}, {
+"poses": {},
+"t": 1.75
+}],
+"duracion": 2.0,
+"nombre": "quieto"
+}, {
+"bucle": true,
+"claves": [{
+"poses": {},
+"t": 0.0
+}, {
+"poses": {},
+"t": 0.08
+}, {
+"poses": {},
+"t": 0.17
+}, {
+"poses": {},
+"t": 0.25
+}, {
+"poses": {},
+"t": 0.33
+}, {
+"poses": {},
+"t": 0.42
+}, {
+"poses": {},
+"t": 0.5
+}, {
+"poses": {},
+"t": 0.58
+}, {
+"poses": {},
+"t": 0.67
+}, {
+"poses": {},
+"t": 0.75
+}, {
+"poses": {},
+"t": 0.8300000000000001
+}, {
+"poses": {},
+"t": 0.92
+}],
+"duracion": 1.0,
+"nombre": "caminar"
+}]
+objetivo = "ps1_objeto"
+escena_exportada = "res://assets/modelos/save/save.tscn"

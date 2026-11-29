@@ -1,0 +1,4 @@
+[gd_resource type="SystemFont" format=3 uid="uid://i3h6snxhw5qe"]
+
+[resource]
+font_names = PackedStringArray("Pixelta")

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EstiloCorrupcion" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/mundo/estilo_corrupcion.gd" id="1_6yhua"]
+
+[resource]
+script = ExtResource("1_6yhua")
+num_colores = 3
+color_1 = Color(0.8784314, 0.96862745, 1, 1)
+color_2 = Color(0.49803922, 0.83137256, 1, 1)
+color_3 = Color(0.16470589, 0.49803922, 1, 1)
+modo_color = 0
+color_vacio = Color(0.039215688, 0.101960786, 0.2, 1)
+agujeros = 0.2
+forma = 2
+relleno = 0.95
+movimiento = 4
+velocidad = 2.0
+parpadeo = 0.05
+onda = 0.4
+onda_vel = 0.5
+onda_largo = 3.0
+forma_cubos = 2
+modo_cubos = 2
+vel_cubos = 0.3
+girar_cubos = true

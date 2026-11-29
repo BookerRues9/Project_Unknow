@@ -1,0 +1,184 @@
+{
+	"version": 1.0,
+	"name": "menu",
+	"reference": [
+		1920.0,
+		1080.0
+	],
+	"scale_mode": "width",
+	"safe_area": false,
+	"background": "#11131c",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "tittle",
+			"type": "label",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				-390.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "projectunknow",
+			"size": [
+				710.0,
+				150.0
+			],
+			"font_size": 74.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres"
+		},
+		{
+			"id": "boton",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-10.0,
+				-110.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "play",
+			"size": [
+				460.0,
+				90.0
+			],
+			"font_size": 39.0,
+			"color": "#ffffff",
+			"bg_color": "",
+			"radius": 10.0,
+			"action": "",
+			"on_press": "scene",
+			"scene_path": "res://escenas/niveles/devtest/devtest.tscn",
+			"scene_mode": "transicion",
+			"tex_normal": "res://assets/sprites/test.png",
+			"border_width": 10.0
+		},
+		{
+			"id": "resume",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-10.0,
+				40.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "resume",
+			"size": [
+				460.0,
+				90.0
+			],
+			"font_size": 38.0,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14.0,
+			"action": "",
+			"on_press": "scene"
+		},
+		{
+			"id": "settings",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-10.0,
+				200.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "settings",
+			"size": [
+				460.0,
+				90.0
+			],
+			"font_size": 38.0,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14.0,
+			"action": "settings",
+			"on_press": "menu",
+			"goto": "res://menus/settings.json"
+		},
+		{
+			"id": "exit",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-10.0,
+				350.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "exit",
+			"size": [
+				460.0,
+				90.0
+			],
+			"font_size": 38.0,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14.0,
+			"action": "",
+			"on_press": "quit"
+		},
+		{
+			"id": "escena",
+			"type": "scene",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-7.59999847412109,
+				-4.09999847412109
+			],
+			"size_mode": [
+				"%",
+				"%"
+			],
+			"scene": "res://escenas/niveles/fondos/bg_1.tscn",
+			"size": [
+				99.5,
+				99.5
+			],
+			"z": -10.0,
+			"transparent": false,
+			"scene_input": false,
+			"anim_in": "none",
+			"anim_in_delay": 0.2,
+			"anim_in_time": 0.65,
+			"scene_pick": "one",
+			"anim_out": "none",
+			"scene_list": "res://escenas/niveles/fondos/bg_1.tscn",
+			"scene_fade_color": "#040303",
+			"scene_shrink": 3.0
+		}
+	],
+	"pixel_art": true
+}

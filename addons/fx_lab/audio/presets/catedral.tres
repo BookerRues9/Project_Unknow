@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_fhxlk"]
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_pgl8t"]
+predelay_msec = 90.0
+room_size = 1.0
+damping = 0.1
+dry = 0.8
+wet = 0.55
+
+[resource]
+script = ExtResource("1_fhxlk")
+effects = Array[AudioEffect]([SubResource("AudioEffectReverb_pgl8t")])
+description = "Reverberación enorme y suave. Iglesias, salas grandes, lugares sagrados."

@@ -1,0 +1,861 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/eventos/ejemplo/jugador_demo.gd" id="1_fkw1t"]
+[ext_resource type="Script" path="res://addons/eventos/runtime/eventos.gd" id="2_c2qnm"]
+
+[sub_resource type="Environment" id="Environment_u3sux"]
+background_mode = 1
+background_color = Color(0.11372549, 0.12156863, 0.16862746, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6, 0.6, 0.7, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sx2sv"]
+albedo_color = Color(0.23137255, 0.25882354, 0.32156864, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7um1i"]
+material = SubResource("StandardMaterial3D_sx2sv")
+size = Vector3(32, 1, 32)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dbau0"]
+size = Vector3(32, 1, 32)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fkh1d"]
+albedo_color = Color(0.36862746, 0.41568628, 0.5019608, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m71m0"]
+material = SubResource("StandardMaterial3D_fkh1d")
+size = Vector3(4, 2, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chtrg"]
+size = Vector3(4, 2, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kwoal"]
+albedo_color = Color(0.36862746, 0.41568628, 0.5019608, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dlbo0"]
+material = SubResource("StandardMaterial3D_kwoal")
+size = Vector3(0.5, 2, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bao6k"]
+size = Vector3(0.5, 2, 5)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d3vfb"]
+radius = 0.35
+height = 1.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ypujo"]
+albedo_color = Color(0.53333336, 0.7529412, 0.8156863, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_rggdb"]
+material = SubResource("StandardMaterial3D_ypujo")
+radius = 0.35
+height = 1.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1wtwc"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_aexge"]
+material = SubResource("StandardMaterial3D_1wtwc")
+size = Vector3(0.2, 0.2, 0.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xf37d"]
+albedo_color = Color(0.6392157, 0.74509805, 0.54901963, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n70xo"]
+material = SubResource("StandardMaterial3D_xf37d")
+size = Vector3(0.8, 1.7, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qd8d6"]
+size = Vector3(0.8, 1.7, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_50sjo"]
+albedo_color = Color(0.7058824, 0.5568628, 0.6784314, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ivh6e"]
+material = SubResource("StandardMaterial3D_50sjo")
+size = Vector3(0.8, 1.7, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6hw6h"]
+size = Vector3(0.8, 1.7, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vb0w4"]
+albedo_color = Color(0.8156863, 0.5294118, 0.4392157, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mvc70"]
+material = SubResource("StandardMaterial3D_vb0w4")
+size = Vector3(1, 0.7, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qewvp"]
+size = Vector3(1, 0.7, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s5vpc"]
+albedo_color = Color(0.92156863, 0.79607844, 0.54509807, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5leon"]
+material = SubResource("StandardMaterial3D_s5vpc")
+size = Vector3(3, 2.5, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_07kyw"]
+size = Vector3(3, 2.5, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ua53i"]
+albedo_color = Color(1, 0.84313726, 0.36862746, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_g5b6x"]
+material = SubResource("StandardMaterial3D_ua53i")
+size = Vector3(0.4, 0.4, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5lr88"]
+albedo_color = Color(1, 0.84313726, 0.36862746, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0pw3y"]
+material = SubResource("StandardMaterial3D_5lr88")
+size = Vector3(0.4, 0.4, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yldoe"]
+albedo_color = Color(1, 0.84313726, 0.36862746, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nbnu7"]
+material = SubResource("StandardMaterial3D_yldoe")
+size = Vector3(0.4, 0.4, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_csh7m"]
+albedo_color = Color(0.7490196, 0.38039216, 0.41568628, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_axgk3"]
+material = SubResource("StandardMaterial3D_csh7m")
+size = Vector3(0.8, 1.4, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k20yx"]
+size = Vector3(0.8, 1.4, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_emtal"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8j1qq"]
+material = SubResource("StandardMaterial3D_emtal")
+size = Vector3(0.5, 0.2, 0.2)
+
+[node name="SalaEventos" type="Node3D" unique_id=877833874]
+
+[node name="@WorldEnvironment@2" type="WorldEnvironment" parent="." unique_id=619533863]
+environment = SubResource("Environment_u3sux")
+
+[node name="@DirectionalLight3D@3" type="DirectionalLight3D" parent="." unique_id=763763208]
+transform = Transform3D(0.8660254, -0.40957603, 0.28678823, 0, 0.57357645, 0.81915206, -0.5, -0.7094065, 0.49673176, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Suelo" type="StaticBody3D" parent="." unique_id=1330039264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Suelo" unique_id=1222348659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("BoxMesh_7um1i")
+
+[node name="@CollisionShape3D@4" type="CollisionShape3D" parent="Suelo" unique_id=1771903076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_dbau0")
+
+[node name="Muro1" type="StaticBody3D" parent="." unique_id=1487692934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -4)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Muro1" unique_id=1886352644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("BoxMesh_m71m0")
+
+[node name="@CollisionShape3D@5" type="CollisionShape3D" parent="Muro1" unique_id=882190668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_chtrg")
+
+[node name="Muro2" type="StaticBody3D" parent="." unique_id=566526976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Muro2" unique_id=908326457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("BoxMesh_dlbo0")
+
+[node name="@CollisionShape3D@6" type="CollisionShape3D" parent="Muro2" unique_id=905258648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_bao6k")
+
+[node name="Jugador" type="CharacterBody3D" parent="." unique_id=1661324426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+script = ExtResource("1_fkw1t")
+
+[node name="@CollisionShape3D@7" type="CollisionShape3D" parent="Jugador" unique_id=1915474541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("CapsuleShape3D_d3vfb")
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Jugador" unique_id=411430833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = SubResource("CapsuleMesh_rggdb")
+
+[node name="@MeshInstance3D@8" type="MeshInstance3D" parent="Jugador/Cuerpo" unique_id=1613283657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.35)
+mesh = SubResource("BoxMesh_aexge")
+
+[node name="Camara" type="Camera3D" parent="Jugador" unique_id=1173890065]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 7, 7)
+current = true
+
+[node name="CamaraCine" type="Camera3D" parent="." unique_id=241469994]
+transform = Transform3D(0.75257665, 0.20593871, -0.62547386, 0, 0.9498397, 0.31273693, 0.6585046, -0.2353585, 0.71482724, -13, 4, 8)
+
+[node name="Ana" type="StaticBody3D" parent="." unique_id=1648852846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 3)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Ana" unique_id=1661464376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+mesh = SubResource("BoxMesh_n70xo")
+
+[node name="@CollisionShape3D@9" type="CollisionShape3D" parent="Ana" unique_id=624932809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("BoxShape3D_qd8d6")
+
+[node name="Eventos" type="Node" parent="Ana" unique_id=1689757521]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "mirar",
+"p": {
+"a": ""
+}
+}, {
+"a": "elegir",
+"p": {
+"opciones": "Sí|No",
+"pregunta": "¿Me ayudas a buscar mi gato?",
+"var": "respuesta"
+}
+}, {
+"a": "si_var",
+"p": {
+"comp": "=",
+"valor": "1",
+"var": "respuesta"
+}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "¡Gracias! Se fue hacia el bosque."
+}
+}, {
+"a": "var",
+"p": {
+"op": "=",
+"valor": "1",
+"var": "mision_gato"
+}
+}, {
+"a": "si_no",
+"p": {}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "Vaya... bueno."
+}
+}, {
+"a": "fin_si",
+"p": {}
+}],
+"e": "interactuar",
+"p": {
+"accion": "action_z",
+"altura": 1.6,
+"aviso": "!",
+"dist": 1.6
+},
+"una_vez": false
+}]
+
+[node name="Cartel" type="Label3D" parent="." unique_id=800977330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.6, 3)
+pixel_size = 0.012
+billboard = 1
+text = "NPC (Z para hablar)"
+font_size = 48
+outline_size = 10
+
+[node name="Beto" type="StaticBody3D" parent="." unique_id=1302681023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 6)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Beto" unique_id=604124216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+mesh = SubResource("BoxMesh_ivh6e")
+
+[node name="@CollisionShape3D@10" type="CollisionShape3D" parent="Beto" unique_id=1253548990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("BoxShape3D_6hw6h")
+
+[node name="Eventos" type="Node" parent="Beto" unique_id=1171611067]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "mirar",
+"p": {
+"a": ""
+}
+}, {
+"a": "si_var",
+"p": {
+"comp": "=",
+"valor": "1",
+"var": "hablo_beto"
+}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "Ya te lo dije, ve al norte."
+}
+}, {
+"a": "si_no",
+"p": {}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "Eres nuevo por aquí.
+Si buscas la salida, ve al norte."
+}
+}, {
+"a": "var",
+"p": {
+"op": "=",
+"valor": "1",
+"var": "hablo_beto"
+}
+}, {
+"a": "fin_si",
+"p": {}
+}],
+"e": "interactuar",
+"p": {
+"accion": "action_z",
+"altura": 1.6,
+"aviso": "!",
+"dist": 1.6
+},
+"una_vez": false
+}]
+
+[node name="Cofre" type="StaticBody3D" parent="." unique_id=1846615240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 6)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Cofre" unique_id=161870000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("BoxMesh_mvc70")
+
+[node name="@CollisionShape3D@11" type="CollisionShape3D" parent="Cofre" unique_id=121303334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+shape = SubResource("BoxShape3D_qewvp")
+
+[node name="Eventos" type="Node" parent="Cofre" unique_id=17687293]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "rotar_nodo",
+"p": {
+"esperar": true,
+"nodo": "../Cuerpo",
+"rot": Vector3(-30, 0, 0),
+"seg": 0.3
+}
+}, {
+"a": "dar",
+"p": {
+"aviso": true,
+"cant": 1,
+"obj": "llave"
+}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "¡Encontraste una llave!
+Quizá abra la puerta del norte."
+}
+}],
+"e": "interactuar",
+"p": {
+"accion": "action_z",
+"altura": 1.6,
+"aviso": "!",
+"dist": 1.6
+},
+"una_vez": true
+}]
+
+[node name="@Label3D@12" type="Label3D" parent="." unique_id=1371588879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.5, 6)
+pixel_size = 0.012
+billboard = 1
+text = "Cofre"
+font_size = 48
+outline_size = 10
+
+[node name="Puerta" type="StaticBody3D" parent="." unique_id=224945453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Puerta" unique_id=771454700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+mesh = SubResource("BoxMesh_5leon")
+
+[node name="@CollisionShape3D@13" type="CollisionShape3D" parent="Puerta" unique_id=201995371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+shape = SubResource("BoxShape3D_07kyw")
+
+[node name="Eventos" type="Node" parent="Puerta" unique_id=602967029]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "si_obj",
+"p": {
+"cant": 1,
+"no": false,
+"obj": "llave"
+}
+}, {
+"a": "quitar",
+"p": {
+"cant": 1,
+"obj": "llave"
+}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "Usaste la llave."
+}
+}, {
+"a": "mover_nodo",
+"p": {
+"esperar": true,
+"mov": Vector3(0, 3, 0),
+"nodo": "",
+"seg": 1.0
+}
+}, {
+"a": "destruir",
+"p": {
+"nodo": "",
+"recordar": true
+}
+}, {
+"a": "si_no",
+"p": {}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "Está cerrada con llave."
+}
+}, {
+"a": "fin_si",
+"p": {}
+}],
+"e": "interactuar",
+"p": {
+"accion": "action_z",
+"altura": 1.6,
+"aviso": "!",
+"dist": 1.6
+},
+"una_vez": false
+}]
+
+[node name="@Label3D@14" type="Label3D" parent="." unique_id=352951417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, -9)
+pixel_size = 0.012
+billboard = 1
+text = "Puerta (necesita llave)"
+font_size = 48
+outline_size = 10
+
+[node name="Moneda1" type="Node3D" parent="." unique_id=31019335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.3, 0)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Moneda1" unique_id=2066980578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("BoxMesh_g5b6x")
+
+[node name="Eventos" type="Node" parent="Moneda1" unique_id=1342043361]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "dar",
+"p": {
+"aviso": false,
+"cant": 1,
+"obj": "moneda"
+}
+}, {
+"a": "var",
+"p": {
+"op": "+",
+"valor": "1",
+"var": "monedas"
+}
+}, {
+"a": "texto",
+"p": {
+"esperar": false,
+"pos": "Arriba",
+"seg": 1.2,
+"texto": "Monedas: {monedas}"
+}
+}, {
+"a": "destruir",
+"p": {
+"nodo": "",
+"recordar": true
+}
+}],
+"e": "tocar",
+"p": {
+"radio": 0.7
+},
+"una_vez": true
+}, {
+"acciones": [{
+"a": "rotar_nodo",
+"p": {
+"esperar": true,
+"nodo": "",
+"rot": Vector3(0, 90, 0),
+"seg": 0.5
+}
+}],
+"e": "cada",
+"p": {
+"azar": 0.0,
+"seg": 0.01
+},
+"una_vez": false
+}]
+
+[node name="Moneda2" type="Node3D" parent="." unique_id=1160170788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Moneda2" unique_id=2050164087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("BoxMesh_0pw3y")
+
+[node name="Eventos" type="Node" parent="Moneda2" unique_id=1149895993]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "dar",
+"p": {
+"aviso": false,
+"cant": 1,
+"obj": "moneda"
+}
+}, {
+"a": "var",
+"p": {
+"op": "+",
+"valor": "1",
+"var": "monedas"
+}
+}, {
+"a": "texto",
+"p": {
+"esperar": false,
+"pos": "Arriba",
+"seg": 1.2,
+"texto": "Monedas: {monedas}"
+}
+}, {
+"a": "destruir",
+"p": {
+"nodo": "",
+"recordar": true
+}
+}],
+"e": "tocar",
+"p": {
+"radio": 0.7
+},
+"una_vez": true
+}, {
+"acciones": [{
+"a": "rotar_nodo",
+"p": {
+"esperar": true,
+"nodo": "",
+"rot": Vector3(0, 90, 0),
+"seg": 0.5
+}
+}],
+"e": "cada",
+"p": {
+"azar": 0.0,
+"seg": 0.01
+},
+"una_vez": false
+}]
+
+[node name="Moneda3" type="Node3D" parent="." unique_id=1357593988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.3, 0)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Moneda3" unique_id=1302485389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+mesh = SubResource("BoxMesh_nbnu7")
+
+[node name="Eventos" type="Node" parent="Moneda3" unique_id=1577457822]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "dar",
+"p": {
+"aviso": false,
+"cant": 1,
+"obj": "moneda"
+}
+}, {
+"a": "var",
+"p": {
+"op": "+",
+"valor": "1",
+"var": "monedas"
+}
+}, {
+"a": "texto",
+"p": {
+"esperar": false,
+"pos": "Arriba",
+"seg": 1.2,
+"texto": "Monedas: {monedas}"
+}
+}, {
+"a": "destruir",
+"p": {
+"nodo": "",
+"recordar": true
+}
+}],
+"e": "tocar",
+"p": {
+"radio": 0.7
+},
+"una_vez": true
+}, {
+"acciones": [{
+"a": "rotar_nodo",
+"p": {
+"esperar": true,
+"nodo": "",
+"rot": Vector3(0, 90, 0),
+"seg": 0.5
+}
+}],
+"e": "cada",
+"p": {
+"azar": 0.0,
+"seg": 0.01
+},
+"una_vez": false
+}]
+
+[node name="Enemigo" type="CharacterBody3D" parent="." unique_id=1051227147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -5)
+
+[node name="Cuerpo" type="MeshInstance3D" parent="Enemigo" unique_id=718493188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("BoxMesh_axgk3")
+
+[node name="@CollisionShape3D@15" type="CollisionShape3D" parent="Enemigo" unique_id=2058455026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("BoxShape3D_k20yx")
+
+[node name="@MeshInstance3D@16" type="MeshInstance3D" parent="Enemigo" unique_id=689553597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, -0.42)
+mesh = SubResource("BoxMesh_8j1qq")
+
+[node name="Eventos" type="Node" parent="Enemigo" unique_id=1027320860]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "comportamiento",
+"p": {
+"radio": 4.0,
+"ruta": "../../Ruta_Enemigo",
+"tipo": "Patrullar",
+"vel": 1.5
+}
+}],
+"e": "inicio",
+"p": {},
+"una_vez": false
+}, {
+"acciones": [{
+"a": "detener",
+"p": {}
+}, {
+"a": "mirar",
+"p": {
+"a": ""
+}
+}, {
+"a": "esperar",
+"p": {
+"seg": 0.4
+}
+}, {
+"a": "comportamiento",
+"p": {
+"radio": 4.0,
+"ruta": "",
+"tipo": "Perseguir al jugador",
+"vel": 2.8
+}
+}],
+"e": "ver",
+"p": {
+"angulo": 100.0,
+"dist": 7.0,
+"muros": true
+},
+"una_vez": false
+}, {
+"acciones": [{
+"a": "comportamiento",
+"p": {
+"radio": 4.0,
+"ruta": "../../Ruta_Enemigo",
+"tipo": "Patrullar",
+"vel": 1.5
+}
+}],
+"e": "perder",
+"p": {
+"seg": 2.0
+},
+"una_vez": false
+}, {
+"acciones": [{
+"a": "bloquear",
+"p": {
+"si": true
+}
+}, {
+"a": "detener",
+"p": {}
+}, {
+"a": "fundido",
+"p": {
+"color": "Rojo",
+"seg": 0.5,
+"tipo": "A negro"
+}
+}, {
+"a": "escena",
+"p": {
+"corrupcion": 0,
+"ruta": ""
+}
+}],
+"e": "tocar",
+"p": {
+"radio": 0.7
+},
+"una_vez": false
+}]
+
+[node name="Ruta_Enemigo" type="Node3D" parent="." unique_id=1481605303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -5)
+
+[node name="Punto1" type="Marker3D" parent="Ruta_Enemigo" unique_id=1800493600]
+
+[node name="Punto2" type="Marker3D" parent="Ruta_Enemigo" unique_id=1365679451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+
+[node name="Punto3" type="Marker3D" parent="Ruta_Enemigo" unique_id=903477425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -4)
+
+[node name="Punto4" type="Marker3D" parent="Ruta_Enemigo" unique_id=1619722063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="ZonaCinematica" type="Node3D" parent="." unique_id=1507417414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -4)
+
+[node name="Eventos" type="Node" parent="ZonaCinematica" unique_id=1184956407]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "bloquear",
+"p": {
+"si": true
+}
+}, {
+"a": "camara",
+"p": {
+"cam": "../../CamaraCine",
+"seg": 0.8
+}
+}, {
+"a": "temblor",
+"p": {
+"fuerza": 0.1,
+"seg": 0.5
+}
+}, {
+"a": "mover_jugador",
+"p": {
+"destino": "../../Ana"
+}
+}, {
+"a": "dialogo",
+"p": {
+"esperar": true,
+"texto": "¿Qué fue eso...?"
+}
+}, {
+"a": "esperar",
+"p": {
+"seg": 0.5
+}
+}, {
+"a": "camara_volver",
+"p": {}
+}, {
+"a": "bloquear",
+"p": {
+"si": false
+}
+}],
+"e": "tocar",
+"p": {
+"radio": 1.5
+},
+"una_vez": true
+}]
+
+[node name="@Label3D@17" type="Label3D" parent="." unique_id=1087107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 1, -4)
+pixel_size = 0.012
+billboard = 1
+text = "Zona de cinemática"
+font_size = 48
+outline_size = 10
+
+[node name="Titulo" type="Node" parent="." unique_id=1264744502]
+
+[node name="Eventos" type="Node" parent="Titulo" unique_id=55312708]
+script = ExtResource("2_c2qnm")
+datos = [{
+"acciones": [{
+"a": "texto",
+"p": {
+"esperar": false,
+"pos": "Centro",
+"seg": 2.5,
+"texto": "Sala de pruebas: Eventos"
+}
+}],
+"e": "inicio",
+"p": {},
+"una_vez": false
+}]

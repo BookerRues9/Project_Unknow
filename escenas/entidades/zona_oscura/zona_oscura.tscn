@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ct7hf3qyacwtj"]
+
+[ext_resource type="Script" uid="uid://d0kbb5tr5o15v" path="res://scripts/entidades/zona_oscura.gd" id="1_zo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(6, 4, 6)
+
+[node name="ZonaOscura" type="Area3D" unique_id=1870782676]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_zo")
+
+[node name="Forma" type="CollisionShape3D" parent="." unique_id=101982552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+shape = SubResource("BoxShape3D_1")
+debug_color = Color(1, 0.2901961, 0, 0.96862745)

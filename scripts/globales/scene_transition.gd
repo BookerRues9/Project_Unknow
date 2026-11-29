@@ -13,22 +13,42 @@ func _ready() -> void:
 	add_child(color_rect)
 
 # Ahora acepta un parámetro opcional: corruption_level (por defecto 0)
-func change_scene(target_scene: String, corruption_level: int = 0) -> void:
-	# 1. Fade In (oscurecer pantalla)
-	var tween = create_tween()
+func change_scene(target_scene: String, corruption_level: int = 0, fade_in_seg: float = 0.5) -> void:
+	# 1. Fade In (oscurecer pantalla). fade_in_seg = 0 -> negro de golpe.
 	color_rect.mouse_filter = Control.MOUSE_FILTER_STOP
-	tween.tween_property(color_rect, "color:a", 1.0, 0.5)
-	await tween.finished
+	if fade_in_seg <= 0.0:
+		color_rect.color.a = 1.0
+	else:
+		var tween = create_tween()
+		tween.tween_property(color_rect, "color:a", 1.0, fade_in_seg)
+		await tween.finished
 	
 	# 2. EFECTOS DE CORRUPCIÓN MIENTRAS ESTÁ EN NEGRO
 	await _apply_corruption_effects(corruption_level)
 	
 	# 3. Cambiar de mapa físicamente
-	get_tree().change_scene_to_file(target_scene)
+	GameManager.cambiar_escena_en_viewport(target_scene)
 	
 	# 4. Fade Out (aclarar pantalla)
-	tween = create_tween()
+	var tween = create_tween()
 	tween.tween_property(color_rect, "color:a", 0.0, 0.5)
+	await tween.finished
+	color_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+
+## Pone la pantalla en negro (fade in). Úsalo con await.
+func oscurecer(seg: float = 0.4) -> void:
+	color_rect.mouse_filter = Control.MOUSE_FILTER_STOP
+	if seg <= 0.0:
+		color_rect.color.a = 1.0   # negro de golpe, sin fade
+		return
+	var tween = create_tween()
+	tween.tween_property(color_rect, "color:a", 1.0, seg)
+	await tween.finished
+
+## Quita el negro (fade out). Úsalo con await.
+func aclarar(seg: float = 0.6) -> void:
+	var tween = create_tween()
+	tween.tween_property(color_rect, "color:a", 0.0, maxf(0.0, seg))
 	await tween.finished
 	color_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 

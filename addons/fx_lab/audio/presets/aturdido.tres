@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AudioFXPreset" format=3]
+
+[ext_resource type="Script" path="res://addons/fx_lab/runtime/audio_fx_preset.gd" id="1_n7xtk"]
+
+[sub_resource type="AudioEffectLowPassFilter" id="AudioEffectLowPassFilter_1di7o"]
+cutoff_hz = 280.0
+resonance = 0.1
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_2nowt"]
+predelay_msec = 30.0
+room_size = 0.7
+damping = 0.6
+
+[resource]
+script = ExtResource("1_n7xtk")
+effects = Array[AudioEffect]([SubResource("AudioEffectLowPassFilter_1di7o"), SubResource("AudioEffectReverb_2nowt")])
+volume_db = -4.0
+description = "Después de una explosión: casi todo apagado y lejano."

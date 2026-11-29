@@ -1,0 +1,334 @@
+{
+	"version": 1,
+	"name": "principal",
+	"reference": [
+		1920,
+		1080
+	],
+	"scale_mode": "fit",
+	"safe_area": true,
+	"background": "#11131c",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "titulo",
+			"type": "label",
+			"text": "menu.title",
+			"anchor": [
+				0.5,
+				0.0
+			],
+			"offset": [
+				0,
+				90
+			],
+			"size": [
+				1200,
+				140
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 110,
+			"color": "#ffffff",
+			"overrides": {
+				"mobile": {
+					"offset": [
+						0,
+						140
+					]
+				}
+			}
+		},
+		{
+			"id": "subtitulo",
+			"type": "label",
+			"text": "menu.subtitle",
+			"anchor": [
+				0.5,
+				0.0
+			],
+			"offset": [
+				0,
+				220
+			],
+			"size": [
+				1200,
+				60
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 36,
+			"color": "#9aa3c7",
+			"overrides": {
+				"mobile": {
+					"offset": [
+						0,
+						290
+					]
+				}
+			}
+		},
+		{
+			"id": "jugar",
+			"type": "button",
+			"text": "menu.play",
+			"action": "jugar",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				-60
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14,
+			"platforms": [],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						-87.0
+					]
+				}
+			},
+			"default_focus": true
+		},
+		{
+			"id": "opciones",
+			"type": "button",
+			"text": "menu.options",
+			"action": "opciones",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				50
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#2b3350",
+			"radius": 14,
+			"platforms": [],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						72.5
+					]
+				}
+			}
+		},
+		{
+			"id": "creditos",
+			"type": "button",
+			"text": "menu.credits",
+			"action": "creditos",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				160
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#2b3350",
+			"radius": 14,
+			"platforms": [],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						232.0
+					]
+				}
+			}
+		},
+		{
+			"id": "salir",
+			"type": "button",
+			"text": "menu.quit",
+			"action": "salir",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				270
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#5a2b35",
+			"radius": 14,
+			"platforms": [
+				"desktop"
+			],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						391.5
+					]
+				}
+			}
+		},
+		{
+			"id": "calificar",
+			"type": "button",
+			"text": "menu.rate",
+			"action": "calificar",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				270
+			],
+			"size": [
+				460,
+				90
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#2b5a3b",
+			"radius": 14,
+			"platforms": [
+				"mobile"
+			],
+			"overrides": {
+				"mobile": {
+					"size": [
+						640,
+						130
+					],
+					"font_size": 54,
+					"offset": [
+						0,
+						391.5
+					]
+				}
+			}
+		},
+		{
+			"id": "ayuda_mando",
+			"type": "label",
+			"text": "menu.console_hint",
+			"anchor": [
+				0.5,
+				1.0
+			],
+			"offset": [
+				0,
+				-40
+			],
+			"size": [
+				900,
+				50
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 30,
+			"color": "#9aa3c7",
+			"platforms": [
+				"console"
+			]
+		},
+		{
+			"id": "version",
+			"type": "label",
+			"text": "menu.version",
+			"anchor": [
+				1.0,
+				1.0
+			],
+			"offset": [
+				-30,
+				-20
+			],
+			"size": [
+				200,
+				40
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"font_size": 24,
+			"color": "#5d6585",
+			"align": "right",
+			"platforms": [
+				"!console"
+			]
+		}
+	]
+}

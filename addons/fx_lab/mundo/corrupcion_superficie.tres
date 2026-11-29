@@ -1,0 +1,47 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://addons/fx_lab/mundo/corrupcion.gdshader" id="1_yusg3"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_yusg3")
+shader_parameter/num_colores = null
+shader_parameter/color_1 = null
+shader_parameter/color_2 = null
+shader_parameter/color_3 = null
+shader_parameter/color_4 = null
+shader_parameter/modo_color = null
+shader_parameter/color_vacio = null
+shader_parameter/vacio = null
+shader_parameter/brillo = null
+shader_parameter/variacion_brillo = null
+shader_parameter/pulso = null
+shader_parameter/pulso_vel = null
+shader_parameter/altura_degradado = null
+shader_parameter/forma = null
+shader_parameter/tam_celda = 0.15
+shader_parameter/proporcion = null
+shader_parameter/relleno = null
+shader_parameter/borde_celda = null
+shader_parameter/oscuridad_borde = null
+shader_parameter/celdas_grandes = null
+shader_parameter/cuadros_x = null
+shader_parameter/cuadros_y = null
+shader_parameter/textura_con_color = null
+shader_parameter/movimiento = null
+shader_parameter/velocidad = null
+shader_parameter/parpadeo = null
+shader_parameter/deriva = null
+shader_parameter/tam_grupo = null
+shader_parameter/direccion = null
+shader_parameter/onda = null
+shader_parameter/onda_vel = null
+shader_parameter/onda_largo = null
+shader_parameter/respirar = null
+shader_parameter/respirar_vel = null
+shader_parameter/cantidad = 0.35
+shader_parameter/progreso = null
+shader_parameter/usar_centro = null
+shader_parameter/centro = null
+shader_parameter/radio = null
+shader_parameter/suavidad = null

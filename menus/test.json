@@ -1,0 +1,40 @@
+{
+	"version": 1,
+	"name": "test",
+	"reference": [
+		1920,
+		1080
+	],
+	"scale_mode": "fit",
+	"safe_area": true,
+	"background": "#11131c",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "boton",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0,
+				0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "hola_end",
+			"size": [
+				460,
+				90
+			],
+			"font_size": 38,
+			"color": "#ffffff",
+			"bg_color": "#3a6df0",
+			"radius": 14,
+			"action": ""
+		}
+	]
+}
