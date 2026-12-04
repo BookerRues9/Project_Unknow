@@ -271,18 +271,16 @@ func _a_color(v) -> Color:
 func _input(event: InputEvent) -> void:
 	if not activo:
 		return
-	if event is InputEventKey and event.pressed and not event.echo:
-		match event.keycode:
-			KEY_Z:
-				if _escribiendo:
-					_completar()
-				else:
-					_siguiente()
-				get_viewport().set_input_as_handled()
-			KEY_X:
-				if _escribiendo:
-					_completar()
-				get_viewport().set_input_as_handled()
-			KEY_C:
-				_saltar_todo()
-				get_viewport().set_input_as_handled()
+	if event.is_action_pressed("action_z"):
+		if _escribiendo:
+			_completar()
+		else:
+			_siguiente()
+		get_viewport().set_input_as_handled()
+	elif event.is_action_pressed("action_x"):
+		if _escribiendo:
+			_completar()
+		get_viewport().set_input_as_handled()
+	elif event.is_action_pressed("action_c"):
+		_saltar_todo()
+		get_viewport().set_input_as_handled()

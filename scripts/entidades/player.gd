@@ -8,6 +8,8 @@ extends CharacterBody3D
 ## Nodos esperados en la escena: "Colision" (CollisionShape3D) y "Sprite" (AnimatedSprite3D).
 
 @export var velocidad: float = 4.0
+## Fuerza con la que empuja cajas (RigidBody3D).
+@export var fuerza_empuje: float = 3.0
 ## Si true, el sprite gira alrededor del eje Y para mirar siempre a la cámara
 ## (billboard vertical). Si false, queda fijo en el mundo (tu elección).
 @export var mirar_a_camara: bool = false
@@ -78,8 +80,19 @@ func _physics_process(delta: float) -> void:
 	velocity.x = dir.x * velocidad
 	velocity.z = dir.y * velocidad
 	move_and_slide()
+	_empujar_cuerpos()
 
 	_actualizar_animacion(dir)
+
+## Empuja las cajas (RigidBody3D) con las que choca al caminar.
+func _empujar_cuerpos() -> void:
+	for i in get_slide_collision_count():
+		var c := get_slide_collision(i)
+		var cuerpo := c.get_collider()
+		if cuerpo is RigidBody3D:
+			var empuje := -c.get_normal()
+			empuje.y = 0.0
+			(cuerpo as RigidBody3D).apply_central_impulse(empuje * fuerza_empuje)
 
 func _actualizar_animacion(dir: Vector2) -> void:
 	if dir.length() < 0.1:

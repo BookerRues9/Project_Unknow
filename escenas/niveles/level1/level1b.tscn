@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://bq8agf2n3klfe"]
+
+[ext_resource type="PackedScene" uid="uid://ci2jf877qqloy" path="res://escenas/entidades/trigger/trigger.tscn" id="1_3v3gt"]
+[ext_resource type="Script" uid="uid://27wactjv21gd" path="res://addons/fx_lab/runtime/screen_fx.gd" id="2_wlhfi"]
+[ext_resource type="Resource" uid="uid://d0jfk0bsy17et" path="res://assets/fx/pila_pantalla.tres" id="3_m13vl"]
+[ext_resource type="Shader" uid="uid://h4mwen3m7ifu" path="res://assets/shaders/fx/cielo_distorsion.gdshader" id="4_coqo5"]
+[ext_resource type="PackedScene" uid="uid://4a8mbhv742ub" path="res://escenas/entidades/player/player.tscn" id="5_0knnf"]
+[ext_resource type="Script" uid="uid://dl3bgiigltd7l" path="res://addons/camaras/runtime/camara_juego_3d.gd" id="6_q1bgt"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_m4m6d"]
+shader = ExtResource("4_coqo5")
+shader_parameter/intensidad = 1.0
+shader_parameter/color_a = Color(0.3121758, 0.020072557, 0.081492014, 1)
+shader_parameter/color_b = Color(0, 0, 0, 1)
+shader_parameter/velocidad = 0.5
+
+[sub_resource type="Sky" id="Sky_wlhfi"]
+sky_material = SubResource("ShaderMaterial_m4m6d")
+
+[sub_resource type="Environment" id="Environment_awsdf"]
+background_mode = 2
+background_energy_multiplier = 0.71
+sky = SubResource("Sky_wlhfi")
+ambient_light_source = 3
+ambient_light_energy = 0.0
+
+[node name="Level1b" type="Node3D" unique_id=1880360781]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1693562002]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Node3D" unique_id=112714020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4411621, 0, 1.1962891)
+use_collision = true
+size = Vector3(10.432129, 1, 5.701172)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Node3D" unique_id=1209362524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.256266, 2.396572, 1.1461792)
+use_collision = true
+size = Vector3(1, 3.7876587, 5.614624)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Node3D/CSGBox3D2" unique_id=154621954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0645187, 1.9457655)
+operation = 2
+size = Vector3(1, 1.6468506, 1)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Node3D/CSGBox3D2" unique_id=1424928524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34033132, -1.0578341, 1.9464753)
+size = Vector3(0.3446045, 1.5935059, 1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Node3D" unique_id=1788437185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.06091, 2.396572, 1.1461792)
+use_collision = true
+size = Vector3(1, 3.7876587, 5.614624)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Node3D/CSGBox3D4" unique_id=326281038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.0645187, 1.9457655)
+operation = 2
+size = Vector3(1, 1.6468506, 1)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Node3D/CSGBox3D4" unique_id=549444200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34577227, -1.0578341, 1.9464753)
+size = Vector3(0.3446045, 1.5935059, 1)
+
+[node name="Trigger" parent="Node3D/CSGBox3D4" unique_id=1947426925 instance=ExtResource("1_3v3gt")]
+transform = Transform3D(0.22944629, 0, 0, 0, 0.19739205, 0, 0, 0, 0.5065615, -10.584718, -1.6822085, 1.9399943)
+escena = "uid://cjk7dj0xkothm"
+
+[node name="Trigger2" parent="Node3D/CSGBox3D4" unique_id=1676012939 instance=ExtResource("1_3v3gt")]
+transform = Transform3D(0.32965565, 0, 0, 0, 0.58646244, 0, 0, 0, 0.54021406, -0.40950012, -1.2887245, 1.8885708)
+escena = "uid://bc03oec2a7g6n"
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Node3D" unique_id=1284981141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4359131, 2.430217, -2.0659938)
+use_collision = true
+size = Vector3(10.351318, 3.810669, 1.1347656)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Node3D" unique_id=846252024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5524521, 4.871889, 0.88297725)
+use_collision = true
+size = Vector3(12.124771, 1.2675781, 6.9779434)
+
+[node name="ScreenFX" type="CanvasLayer" parent="." unique_id=892444537]
+script = ExtResource("2_wlhfi")
+stack = ExtResource("3_m13vl")
+metadata/_custom_type_script = "uid://27wactjv21gd"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=345734465]
+environment = SubResource("Environment_awsdf")
+
+[node name="Jugador" parent="." unique_id=1201529162 instance=ExtResource("5_0knnf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6168413, 0.5220785, 3.264039)
+
+[node name="CamaraJuego3D" type="Camera3D" parent="." unique_id=2139693130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5470033, 1.627136, 6.5686693)
+fov = 59.039013
+script = ExtResource("6_q1bgt")
+objetivo = NodePath("../Jugador")
+seguir_z = false
+metadata/_custom_type_script = "uid://dl3bgiigltd7l"
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=660954667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0145798, 0.92377615, 4.0582476)
+spot_range = 9.066448
+spot_angle = 89.99

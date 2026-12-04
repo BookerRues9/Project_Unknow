@@ -1,0 +1,337 @@
+{
+	"version": 1.0,
+	"name": "codigo",
+	"reference": [
+		1920.0,
+		1080.0
+	],
+	"scale_mode": "fit",
+	"safe_area": false,
+	"background": "#0a0a12",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "pantalla",
+			"type": "label",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				-320.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "_ _ _ _",
+			"size": [
+				700.0,
+				140.0
+			],
+			"font_size": 90.0,
+			"color": "#8cff66",
+			"font": "res://assets/fuentes/depixel.tres"
+		},
+		{
+			"id": "pista",
+			"type": "label",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				-200.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "Introduce el codigo",
+			"size": [
+				700.0,
+				60.0
+			],
+			"font_size": 40.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres"
+		},
+		{
+			"id": "tecla_1",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-180.0,
+				-40.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "1",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_2",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				-40.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "2",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_3",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				180.0,
+				-40.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "3",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_4",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-180.0,
+				110.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "4",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_5",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				110.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "5",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_6",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				180.0,
+				110.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "6",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_7",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-180.0,
+				260.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "7",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_8",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				260.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "8",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_9",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				180.0,
+				260.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "9",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "tecla_0",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-180.0,
+				410.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "0",
+			"size": [
+				150.0,
+				130.0
+			],
+			"font_size": 60.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "tecla"
+		},
+		{
+			"id": "borrar",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				0.0,
+				470.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "Borrar",
+			"size": [
+				320.0,
+				100.0
+			],
+			"font_size": 44.0,
+			"color": "#ffcc66",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "borrar"
+		}
+	]
+}

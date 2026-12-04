@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bf8tpexoob7vi"]
+
+[ext_resource type="Script" uid="uid://jfl5j0gs1xnp" path="res://scripts/entidades/jefe_caja.gd" id="1_jefe"]
+[ext_resource type="Script" uid="uid://27wactjv21gd" path="res://addons/fx_lab/runtime/screen_fx.gd" id="1_rwkm4"]
+[ext_resource type="Resource" uid="uid://d0jfk0bsy17et" path="res://assets/fx/pila_pantalla.tres" id="2_llcoo"]
+[ext_resource type="PackedScene" uid="uid://4a8mbhv742ub" path="res://escenas/entidades/player/player.tscn" id="2_player"]
+[ext_resource type="Script" uid="uid://dl3bgiigltd7l" path="res://addons/camaras/runtime/camara_juego_3d.gd" id="3_cam"]
+[ext_resource type="Shader" uid="uid://h4mwen3m7ifu" path="res://assets/shaders/fx/cielo_distorsion.gdshader" id="4_cielo"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cielo"]
+shader = ExtResource("4_cielo")
+shader_parameter/intensidad = 1.0
+shader_parameter/color_a = Color(0.8401436, 0.41404703, 0.16176122, 1)
+shader_parameter/color_b = Color(0.101960786, 0.7176471, 0.6, 1)
+shader_parameter/velocidad = 0.5
+
+[sub_resource type="Sky" id="Sky_1"]
+sky_material = SubResource("ShaderMaterial_cielo")
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 2
+sky = SubResource("Sky_1")
+ambient_light_source = 3
+
+[node name="ArenaJefe" type="Node3D" unique_id=262451648]
+
+[node name="ScreenFX" type="CanvasLayer" parent="." unique_id=403877768]
+script = ExtResource("1_rwkm4")
+stack = ExtResource("2_llcoo")
+metadata/_custom_type_script = "uid://27wactjv21gd"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=517244636]
+environment = SubResource("Environment_1")
+
+[node name="Sol" type="DirectionalLight3D" parent="." unique_id=575955531]
+transform = Transform3D(0.86, -0.25, 0.44, 0, 0.87, 0.5, -0.5, -0.43, 0.75, 0, 10, 0)
+light_energy = 0.6
+
+[node name="Piso" type="StaticBody3D" parent="." unique_id=1828731614]
+
+[node name="PisoCSG" type="CSGBox3D" parent="Piso" unique_id=1081923930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+use_collision = true
+size = Vector3(30, 1, 30)
+
+[node name="Jefe" type="StaticBody3D" parent="." unique_id=2141085754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -10)
+script = ExtResource("1_jefe")
+cielo = SubResource("ShaderMaterial_cielo")
+
+[node name="MallaJefe" type="CSGBox3D" parent="Jefe" unique_id=551742783]
+use_collision = true
+size = Vector3(4, 4, 4)
+
+[node name="Jugador" parent="." unique_id=490675592 instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.010913849, 13.8925705)
+
+[node name="CamaraJuego3D" type="Camera3D" parent="." unique_id=852063792]
+transform = Transform3D(1, 0, 0, 0, 0.99388933, 0.11038146, 0, -0.11038146, 0.99388933, 0, 1.052558, 16.407219)
+script = ExtResource("3_cam")
+objetivo = NodePath("../Jugador")

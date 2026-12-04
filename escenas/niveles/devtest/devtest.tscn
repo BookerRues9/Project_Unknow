@@ -24,6 +24,17 @@
 [ext_resource type="PackedScene" uid="uid://btb3bjumh3kw6" path="res://assets/modelos/trigger_camara.glb" id="21_min4p"]
 [ext_resource type="PackedScene" uid="uid://dng5fcu4uegsq" path="res://assets/modelos/save.glb" id="22_a47t7"]
 [ext_resource type="PackedScene" uid="uid://6j1pukm23ohd" path="res://assets/modelos/puzzle.glb" id="23_b8quh"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/linterna/vista_linterna.tscn" id="25_apqvt"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/forma_secreta/forma_secreta.tscn" id="26_866nj"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/recogible/recogible.tscn" id="27_866nj"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/desvanecedor/desvanecedor.tscn" id="28_y4i5h"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/puerta/puerta.tscn" id="29_ricrm"]
+[ext_resource type="PackedScene" uid="uid://b1htwqi7mgpjh" path="res://assets/modelos/osito.glb" id="30_ljy6d"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/puzzle_cajas/gestor_puzzle.tscn" id="31_n5876"]
+[ext_resource type="PackedScene" uid="uid://bnrhjpteeut5v" path="res://escenas/entidades/placa/placa_presion.tscn" id="32_foel1"]
+[ext_resource type="PackedScene" path="res://escenas/entidades/caja/caja.tscn" id="32_kaf1q"]
+[ext_resource type="PackedScene" path="res://escenas/minijuegos/tiro/blanco.tscn" id="33_p2nwx"]
+[ext_resource type="PackedScene" path="res://escenas/minijuegos/tiro/proyectil.tscn" id="34_o40v4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_qqwr5"]
 
@@ -134,8 +145,8 @@ size = Vector3(1, 4.060791, 9.053215)
 material = ExtResource("1_wniun")
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="Mapa/prueba de camara" unique_id=339201317]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5386324, -0.04637766, -5.086252)
-size = Vector3(12.073013, 4.074524, 1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.782098, -0.04637766, -5.030588)
+size = Vector3(12.559944, 4.074524, 1.1113281)
 material = ExtResource("1_wniun")
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="Mapa/prueba de camara" unique_id=161877702]
@@ -144,13 +155,13 @@ size = Vector3(12.0156555, 4.074524, 1.0913086)
 material = ExtResource("1_wniun")
 
 [node name="prueba de puzzle" type="CSGBox3D" parent="Mapa" unique_id=882093264]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.37533, -0.012559295, -4.9636536)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.02904, -0.012559295, -4.480095)
 use_collision = true
-size = Vector3(8.515259, 1, 10.927307)
+size = Vector3(25.822678, 1, 11.894424)
 material = ExtResource("1_wniun")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="Mapa/prueba de puzzle" unique_id=506526537]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8528948, 3.0200462, -0.055862427)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.095718, 3.0200462, -0.055862427)
 size = Vector3(1, 4.928406, 10.868622)
 material = ExtResource("1_wniun")
 
@@ -160,19 +171,25 @@ operation = 2
 size = Vector3(1.0078125, 2.9702148, 1.966919)
 material = ExtResource("1_wniun")
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="Mapa/prueba de puzzle" unique_id=362797762]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.760683, 3.0200462, 0.13484001)
-size = Vector3(1, 4.928406, 10.868622)
+[node name="miraraqui" type="CSGBox3D" parent="Mapa/prueba de puzzle" unique_id=362797762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.232962, 2.9399757, 0.6877079)
+size = Vector3(2.8925781, 5.0885468, 11.974358)
+material = ExtResource("1_wniun")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Mapa/prueba de puzzle/miraraqui" unique_id=588341749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008853912, -0.5852051, -0.037895203)
+operation = 2
+size = Vector3(2.9439087, 3.7006836, 4.634262)
 material = ExtResource("1_wniun")
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="Mapa/prueba de puzzle" unique_id=282841898]
-transform = Transform3D(-0.03421561, 0, -0.9994145, 0, 1, 0, 0.9994145, 0, -0.03421561, 0.5059023, 3.0200462, -5.836397)
-size = Vector3(1, 4.928406, 9.594955)
+transform = Transform3D(-0.03421561, 0, -0.9994145, 0, 1, 0, 0.9994145, 0, -0.03421561, 0.55721664, 3.0200462, -5.576868)
+size = Vector3(1, 4.928406, 24.765194)
 material = ExtResource("1_wniun")
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="Mapa/prueba de puzzle" unique_id=525142374]
-transform = Transform3D(-0.03421561, 0, -0.9994145, 0, 1, 0, 0.9994145, 0, -0.03421561, 0.5059023, 3.0200462, 5.8772926)
-size = Vector3(1, 4.928406, 9.594955)
+transform = Transform3D(-0.03421561, 0, -0.9994145, 0, 1, 0, 0.9994145, 0, -0.03421561, 0.38054848, 3.0200462, 5.8730016)
+size = Vector3(1, 4.928406, 25.453978)
 material = ExtResource("1_wniun")
 
 [node name="prueba de background" type="CSGBox3D" parent="Mapa" unique_id=590664186]
@@ -188,6 +205,7 @@ material = ExtResource("1_wniun")
 
 [node name="Jugador" parent="." unique_id=1201529162 instance=ExtResource("2_d62kv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5784941, 0.49999976, 15.202573)
+collision_mask = 255
 
 [node name="Trigger" parent="." unique_id=1947426925 instance=ExtResource("3_56ai1")]
 transform = Transform3D(0.6557238, 0, 0, 0, 1.0714622, 0, 0, 0, 0.5783638, -11.90775, 1.7872207, 6.0303836)
@@ -225,7 +243,7 @@ camara_juego = NodePath("../CamaraJuego3D")
 liberar_al_salir = true
 
 [node name="PuntoGuardado" parent="." unique_id=684497741 instance=ExtResource("8_irrvc")]
-transform = Transform3D(0.8979172, 0.44016433, 0, -0.44016433, 0.8979172, 0, 0, 0, 1, -19.6831, -0.15226352, -5.365731)
+transform = Transform3D(0.8979172, 0.44016433, 0, -0.44016433, 0.8979172, 0, 0, 0, 1, -19.6831, -0.06453568, -5.365731)
 
 [node name="NPC" parent="." unique_id=567408808 instance=ExtResource("9_yovgl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.7422695, 0.52500486, -8.049835)
@@ -237,7 +255,7 @@ indicador_sprite = ExtResource("11_a47t7")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.95197, 6.6924143, -1.9670954)
 
 [node name="Fondo3D" parent="." unique_id=1014194253 instance=ExtResource("14_56ai1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.879494, 0.028816223, 11.646023)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.879494, 0.028816223, 13.5040455)
 
 [node name="laberinto" type="Node3D" parent="." unique_id=500971771]
 
@@ -315,7 +333,79 @@ light_energy = 13.176
 spot_range = 34.4292
 
 [node name="puzzle" parent="." unique_id=2005712617 instance=ExtResource("23_b8quh")]
-transform = Transform3D(0.031210912, 0, -0.9995128, 0, 1, 0, 0.9995128, 0, 0.031210912, 8.679584, 5.4754863, -8.165077)
+transform = Transform3D(-0.0018570833, 0.016306248, -0.46111643, -0.00051777833, 0.99986684, 0.0075205304, 1.0168234, 0.0005389251, -0.0008383384, 8.753688, 5.501841, -8.22434)
 
 [node name="error" parent="." unique_id=65792290 instance=ExtResource("12_l0iyf")]
 transform = Transform3D(0.9999442, 0, -0.010574929, 0, 1, 0, 0.010574929, 0, 0.9999442, 2.268753, 1.0238166, 0.10767865)
+
+[node name="VistaLinterna" parent="." unique_id=1712975169 instance=ExtResource("25_apqvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.316638, 0.9715886, -5.3554034)
+
+[node name="FormaSecreta" parent="." unique_id=1459345437 instance=ExtResource("26_866nj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.652628, 3.3506117, -9.717703)
+textura = ExtResource("17_isbli")
+
+[node name="Recogible" parent="." unique_id=200514459 instance=ExtResource("27_866nj")]
+transform = Transform3D(0.47728464, 0, 0, 0, 0.35828048, 0, 0, 0, 0.40696773, 19.164248, 0.27075934, -8.148066)
+
+[node name="Desvanecedor" parent="." unique_id=494042703 instance=ExtResource("28_y4i5h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.724999, 4.9069614, -9.757331)
+objetivo = NodePath("../Mapa/cuarto")
+color_borde = Color(1.2706519e-05, 0.9895273, 0.83492374, 1)
+
+[node name="Trigger3" parent="." unique_id=655235405 instance=ExtResource("3_56ai1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.259102, 1.5361226, -0.83229303)
+
+[node name="Puerta" parent="." unique_id=425064845 instance=ExtResource("29_ricrm")]
+transform = Transform3D(-0.042631146, 0, -0.99909085, 0, 1, 0, 0.99909085, 0, -0.042631146, 21.696358, 0.48743963, -5.1920605)
+
+[node name="Trigger4" parent="." unique_id=1387109313 instance=ExtResource("3_56ai1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.279955, 1.5766435, -5.2995915)
+
+[node name="osito" parent="." unique_id=1117198525 instance=ExtResource("30_ljy6d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.01707, 0.810205, 3.597849)
+
+[node name="prueba de cubitos xd" type="Node3D" parent="." unique_id=2002173288]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="prueba de cubitos xd" unique_id=1569395999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.36209, 0.076283574, -3.9852922)
+use_collision = true
+size = Vector3(17.38443, 1, 12.206787)
+material = ExtResource("1_wniun")
+
+[node name="GestorPuzzle" parent="prueba de cubitos xd" unique_id=93964649 instance=ExtResource("31_n5876")]
+placas = Array[NodePath]([NodePath("../../PlacaPresion")])
+
+[node name="Caja" parent="prueba de cubitos xd" unique_id=1371085186 instance=ExtResource("32_kaf1q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.383778, 0.6228694, -2.877833)
+id = "unico"
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="prueba de cubitos xd" unique_id=887829714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.4113, 0.16859937, -12.915611)
+use_collision = true
+size = Vector3(16.730225, 0.8897705, 5.7592773)
+material = ExtResource("1_wniun")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="prueba de cubitos xd/CSGBox3D2" unique_id=886606561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04748535, 0.8427911, 0.8882971)
+size = Vector3(16.743896, 0.7998047, 1)
+material = ExtResource("1_wniun")
+
+[node name="ZonaBlancos" type="Marker3D" parent="prueba de cubitos xd" unique_id=1387100894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.632935, -4.137835, -21.538237)
+
+[node name="PuntoDisparo" type="Marker3D" parent="prueba de cubitos xd" unique_id=2126133134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.82057, -0.3, -12.104322)
+
+[node name="Blanco" parent="prueba de cubitos xd" unique_id=1108848590 instance=ExtResource("33_p2nwx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.899883, 2.027884, -13.733124)
+
+[node name="Proyectil" parent="prueba de cubitos xd" unique_id=357579901 instance=ExtResource("34_o40v4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.93984, 1.3182697, -10.781939)
+
+[node name="PlacaPresion" parent="." unique_id=1472599814 instance=ExtResource("32_foel1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.569653, 0.59195626, -3.0239477)
+id = "unico"
+
+[connection signal="activado" from="Trigger3" to="Desvanecedor" method="desvanecer_por_trigger"]
+[connection signal="activado" from="Trigger4" to="Puerta" method="abrir_por_trigger"]

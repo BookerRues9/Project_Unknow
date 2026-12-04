@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bnrhjpteeut5v"]
+
+[ext_resource type="Script" uid="uid://1xaacf8676bo" path="res://scripts/entidades/placa_presion.gd" id="1_placa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(1.2, 0.4, 1.2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4jx24"]
+albedo_color = Color(0.0361873, 0.44331357, 0.8440945, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bgqrg"]
+material = SubResource("StandardMaterial3D_4jx24")
+size = Vector3(1.2041626, 0.39068604, 1.1948853)
+
+[node name="PlacaPresion" type="Area3D" unique_id=1472599814]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_placa")
+
+[node name="Forma" type="CollisionShape3D" parent="." unique_id=392502985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_1")
+debug_color = Color(2.0407439e-05, 0.8168427, 0.95255834, 0.41960785)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1296088727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006439209, 0.20108032, -0.00064086914)
+mesh = SubResource("BoxMesh_bgqrg")

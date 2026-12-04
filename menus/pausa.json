@@ -1,0 +1,90 @@
+{
+	"version": 1.0,
+	"name": "pausa",
+	"reference": [
+		1920.0,
+		1080.0
+	],
+	"scale_mode": "width",
+	"safe_area": false,
+	"background": "blur",
+	"platform_scale": {},
+	"elements": [
+		{
+			"id": "titulo",
+			"type": "label",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-620.0,
+				-400.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "PAUSA",
+			"size": [
+				600.0,
+				120.0
+			],
+			"font_size": 80.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres"
+		},
+		{
+			"id": "boton_continuar",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-660.0,
+				-110.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "Continuar",
+			"size": [
+				420.0,
+				90.0
+			],
+			"font_size": 44.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "continuar"
+		},
+		{
+			"id": "boton_salir",
+			"type": "button",
+			"anchor": [
+				0.5,
+				0.5
+			],
+			"offset": [
+				-660.0,
+				30.0
+			],
+			"size_mode": [
+				"px",
+				"px"
+			],
+			"text": "Salir al menu",
+			"size": [
+				420.0,
+				90.0
+			],
+			"font_size": 44.0,
+			"color": "#ffffff",
+			"font": "res://assets/fuentes/depixel.tres",
+			"action": "salir"
+		}
+	],
+	"blur_radio": 3.0,
+	"blur_oscurecer": 0.4
+}

@@ -532,7 +532,19 @@ func rebuild() -> void:
 	if bg != "":
 		var cr := ColorRect.new()
 		cr.name = "_background"
-		cr.color = Color.from_string(bg, Color.BLACK)
+		# Fondo "blur"/"desenfoque" = shader que difumina lo que hay detrás
+		# (el juego pausado). En el editor no hay nada detrás, así que se ve gris.
+		if bg == "blur" or bg == "desenfoque":
+			var sh := load("res://addons/menu_designer/shaders/fondo_desenfoque.gdshader")
+			if sh:
+				var mat := ShaderMaterial.new()
+				mat.shader = sh
+				mat.set_shader_parameter("desenfoque", float(data.get("blur_radio", 3.0)))
+				mat.set_shader_parameter("oscurecer", float(data.get("blur_oscurecer", 0.35)))
+				cr.material = mat
+			cr.color = Color(0.2, 0.2, 0.2, 1.0) if editor_mode else Color.WHITE
+		else:
+			cr.color = Color.from_string(bg, Color.BLACK)
 		cr.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		cr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		if not editor_mode:

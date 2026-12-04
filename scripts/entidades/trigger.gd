@@ -105,7 +105,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	var dlg := get_node_or_null("/root/Dialog")
 	if dlg and dlg.activo:
 		return
-	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_Z:
+	if event.is_action_pressed("action_z"):
 		_activar(_buscar_jugador())
 		get_viewport().set_input_as_handled()
 

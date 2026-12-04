@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bxba2bbi8xk67"]
+
+[ext_resource type="Script" uid="uid://bpw0cdf23lffu" path="res://scripts/entidades/cinematica.gd" id="1_cin"]
+[ext_resource type="Script" uid="uid://c8vw3hvqvg2h" path="res://addons/camaras/runtime/punto_camara_3d.gd" id="2_j64cv"]
+
+[sub_resource type="Animation" id="Animation_al343"]
+length = 0.001
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PuntoCamara3D")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+
+[sub_resource type="Animation" id="Animation_alejar"]
+resource_name = "alejar_girando"
+length = 6.0
+
+[sub_resource type="Animation" id="Animation_j64cv"]
+resource_name = "test"
+length = 3.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PuntoCamara3D")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 1, 0, 0, 2.1612306, 2, 1, 0, 0, 4.3410096)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PuntoCamara3D")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 1, 1, 0, 0, 0.70552677, 0.70868325, 2, 1, 0, 0, 0.9999863, -0.005238247)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1"]
+_data = {
+&"RESET": SubResource("Animation_al343"),
+&"alejar_girando": SubResource("Animation_alejar"),
+&"test": SubResource("Animation_j64cv")
+}
+
+[node name="Cinematica" type="Node3D" unique_id=432332122]
+script = ExtResource("1_cin")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=408841776]
+libraries/ = SubResource("AnimationLibrary_1")
+
+[node name="PuntoCamara3D" type="Camera3D" parent="." unique_id=1319275107]
+script = ExtResource("2_j64cv")
+metadata/_custom_type_script = "uid://c8vw3hvqvg2h"

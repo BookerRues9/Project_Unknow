@@ -11,8 +11,14 @@ extends CanvasLayer
 ##  T             traer al jugador a donde miras
 ##  C             copiar la posición (de lo seleccionado o de la cámara)
 ##  R             volver a donde estaba la cámara del juego
+##  F8            sacar captura estilo PS1 (se guarda en user://capturas)
 
 const S_KEY := "fx_lab/camara_libre/tecla"
+const CARPETA_CAPTURAS := "user://capturas"
+## Resolución vertical de la captura PS1 (el ancho se calcula por proporción).
+const ALTO_PS1 := 240
+## Niveles de color por canal (menos = más look PS1). 32 = suave, 16 = marcado.
+const NIVELES_COLOR := 32
 
 var activa := false
 var _vp: Viewport
@@ -166,6 +172,10 @@ func _input(e: InputEvent) -> void:
 				if is_instance_valid(_cam_previa):
 					_cam.global_transform = _cam_previa.global_transform
 					_giro = Vector2(_cam.rotation.y, _cam.rotation.x)
+			KEY_F8:
+				_capturar.call_deferred(false)   # sin interfaz (solo el juego)
+			KEY_F9:
+				_capturar.call_deferred(true)    # con interfaz
 			KEY_ESCAPE:
 				salir()
 		get_viewport().set_input_as_handled()
@@ -323,9 +333,81 @@ func _traer_jugador() -> void:
 		j.velocity = Vector3.ZERO
 	_avisar("Jugador movido a (%.1f, %.1f, %.1f)" % [destino.x, destino.y, destino.z])
 
+# ================================================================ Captura PS1
+## F8 = sin interfaz (solo el render del juego).  F9 = con interfaz (toda la ventana).
+## Se guarda con aspecto PS1: baja resolución, pixelado nítido y colores reducidos.
+func _capturar(con_interfaz: bool) -> void:
+	# Ocultamos el HUD de la cámara libre para que nunca salga en la foto.
+	var hud_visible := visible
+	visible = false
+	# Esperamos dos frames para que el render quede sin el HUD.
+	await get_tree().process_frame
+	await RenderingServer.frame_post_draw
+
+	var tex: Texture2D = null
+	if con_interfaz:
+		tex = get_viewport().get_texture()          # ventana completa (con UI)
+	elif _vp != null:
+		tex = _vp.get_texture()                      # solo el viewport del juego
+	else:
+		tex = get_viewport().get_texture()
+
+	visible = hud_visible   # restauramos el HUD enseguida
+
+	if tex == null:
+		_avisar("No se pudo leer la imagen")
+		return
+	var img: Image = tex.get_image()
+	if img == null:
+		_avisar("No se pudo leer la imagen")
+		return
+
+	_aplicar_ps1(img)
+
+	DirAccess.make_dir_recursive_absolute(CARPETA_CAPTURAS)
+	var tipo := "ui" if con_interfaz else "juego"
+	var nombre := "ps1_%s_%s.png" % [tipo, Time.get_datetime_string_from_system().replace(":", "-").replace("T", "_")]
+	var ruta := CARPETA_CAPTURAS.path_join(nombre)
+	var err := img.save_png(ruta)
+	if err == OK:
+		_avisar("Captura guardada: " + nombre)
+		print_rich("[color=#80ffe0][Cámara libre][/color] Captura: %s" % ProjectSettings.globalize_path(ruta))
+	else:
+		_avisar("Error al guardar la captura (%d)" % err)
+
+## Aplica el look PS1 a una imagen: baja resolución, color reducido, pixeles duros.
+func _aplicar_ps1(img: Image) -> void:
+	if img.get_width() <= 0 or img.get_height() <= 0:
+		return
+	# Aseguramos un formato que permite leer/escribir pixeles.
+	if img.get_format() != Image.FORMAT_RGBA8:
+		img.convert(Image.FORMAT_RGBA8)
+	# 1. Bajar resolución manteniendo proporción.
+	var prop := float(img.get_width()) / float(img.get_height())
+	var alto := ALTO_PS1
+	var ancho := maxi(1, int(round(alto * prop)))
+	img.resize(ancho, alto, Image.INTERPOLATE_BILINEAR)
+	# 2. Reducir la paleta de color (bandas tipo PS1).
+	_reducir_color(img)
+	# 3. Reescalar a lo grande SIN suavizar (pixeles duros).
+	img.resize(ancho * 3, alto * 3, Image.INTERPOLATE_NEAREST)
+
+## Cuantiza cada canal de color a NIVELES_COLOR pasos.
+func _reducir_color(img: Image) -> void:
+	if NIVELES_COLOR >= 256 or NIVELES_COLOR < 2:
+		return
+	var paso := 255.0 / float(NIVELES_COLOR - 1)
+	for y in img.get_height():
+		for x in img.get_width():
+			var c := img.get_pixel(x, y)
+			c.r = round(c.r * 255.0 / paso) * paso / 255.0
+			c.g = round(c.g * 255.0 / paso) * paso / 255.0
+			c.b = round(c.b * 255.0 / paso) * paso / 255.0
+			img.set_pixel(x, y, c)
+
 # ================================================================ HUD
 func _actualizar_hud() -> void:
-	_hud.text = "CÁMARA LIBRE  [F7 salir]   velocidad %.1f   juego %s\nClic der.: mirar · WASD/flechas · Q/E bajar/subir · Shift rápido · rueda: velocidad\nClic izq.: seleccionar · P: pausa · T: traer jugador · C: copiar posición · R: volver" % [_vel, "PAUSADO" if get_tree().paused else "corriendo"]
+	_hud.text = "CÁMARA LIBRE  [F7 salir]   velocidad %.1f   juego %s\nClic der.: mirar · WASD/flechas · Q/E bajar/subir · Shift rápido · rueda: velocidad\nClic izq.: seleccionar · P: pausa · T: traer jugador · C: copiar posición · R: volver · F8/F9: captura PS1 (sin/con interfaz)" % [_vel, "PAUSADO" if get_tree().paused else "corriendo"]
 
 func _avisar(t: String) -> void:
 	_info.text = t

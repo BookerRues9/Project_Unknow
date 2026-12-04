@@ -42,8 +42,8 @@
 				0.5
 			],
 			"offset": [
-				-10.0,
-				-110.0
+				0.0,
+				-100.0
 			],
 			"size_mode": [
 				"px",
@@ -60,7 +60,7 @@
 			"radius": 10.0,
 			"action": "",
 			"on_press": "scene",
-			"scene_path": "res://escenas/niveles/devtest/devtest.tscn",
+			"scene_path": "res://escenas/niveles/level1/level1a.tscn",
 			"scene_mode": "transicion",
 			"tex_normal": "res://assets/sprites/test.png",
 			"border_width": 10.0

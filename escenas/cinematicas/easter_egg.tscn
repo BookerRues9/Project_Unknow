@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bmc4uny8htds6"]
+
+[ext_resource type="Script" uid="uid://1ytlw4gpku6e" path="res://scripts/minijuegos/easter_egg.gd" id="1_ee"]
+[ext_resource type="Resource" uid="uid://d0jfk0bsy17et" path="res://assets/fx/pila_pantalla.tres" id="3_8wjrs"]
+[ext_resource type="Script" uid="uid://27wactjv21gd" path="res://addons/fx_lab/runtime/screen_fx.gd" id="3_racy2"]
+[ext_resource type="Script" uid="uid://dl3bgiigltd7l" path="res://addons/camaras/runtime/camara_juego_3d.gd" id="4_1g5bb"]
+[ext_resource type="Material" uid="uid://bxd8ddchmkxif" path="res://assets/materiales/dev/default_material.tres" id="4_le1d8"]
+[ext_resource type="PackedScene" uid="uid://b1htwqi7mgpjh" path="res://assets/modelos/osito.glb" id="5_racy2"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 1
+ambient_light_color = Color(0.05, 0.05, 0.06, 1)
+ambient_light_energy = 0.1
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1"]
+material = ExtResource("4_le1d8")
+size = Vector2(30, 30)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+
+[node name="EasterEgg" type="Node3D" unique_id=1185930048]
+script = ExtResource("1_ee")
+dialogos = Array[String](["...", "asi que has terminado", "bueno tengo noticias para ti", "no hay nada mas para ti", "ya puedes irte vete y no vuelvas no necesitamos que vuelvas eres libre de seguir con tu rumbo este juego a terminado", "a menos que..."])
+
+[node name="ScreenFX" type="CanvasLayer" parent="." unique_id=990867264]
+script = ExtResource("3_racy2")
+stack = ExtResource("3_8wjrs")
+metadata/_custom_type_script = "uid://27wactjv21gd"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=410780650]
+environment = SubResource("Environment_1")
+
+[node name="Piso" type="MeshInstance3D" parent="." unique_id=1100509808]
+mesh = SubResource("PlaneMesh_1")
+
+[node name="Caja" type="StaticBody3D" parent="." unique_id=653865666]
+
+[node name="Colision" type="CollisionShape3D" parent="Caja" unique_id=125812555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_1")
+
+[node name="Foco" type="SpotLight3D" parent="." unique_id=704316014]
+transform = Transform3D(1, 0, 0, 0, 0.0076249246, 0.999971, 0, -0.999971, 0.0076249246, -0.089836955, 3.9486027, -0.69278884)
+light_energy = 6.0
+spot_range = 6.01686
+spot_angle = 41.97
+
+[node name="CamaraJuego3D" type="Camera3D" parent="." unique_id=1450242232]
+transform = Transform3D(1, 0, 0, 0, 0.9019015, 0.43194175, 0, -0.43194175, 0.9019015, 0.026555419, 2.2081923, 4.233137)
+script = ExtResource("4_1g5bb")
+objetivo = NodePath("../osito")
+metadata/_custom_type_script = "uid://dl3bgiigltd7l"
+
+[node name="osito" parent="." unique_id=1117198525 instance=ExtResource("5_racy2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008771539, 0.16564322, -0.16881752)
